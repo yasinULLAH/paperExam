@@ -1,18 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Yasin Ullah, Pakistan">
-    <meta name="description" content="Offline-first exam paper generator with rich text editor and PDF/Image export.">
-    <meta name="keywords" content="exam paper generator, offline, IndexedDB, rich text, KaTeX, HTML to PDF, HTML to Image, vanilla JS, Pakistan">
-    <title>Exam Paper Generator</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" crossorigin="anonymous"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJMnLotFK3NM8uHXYGzzsFg ThackerCzkNWXu6T7b4P/TTbtJgVCFMbTTJ4JttbLCH8XnhoEDsSaDfXhXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Yasin Ullah, Pakistan" name="author"/>
+<meta content="Offline-first exam paper generator with rich text editor and PDF/Image export." name="description"/>
+<meta content="exam paper generator, offline, IndexedDB, rich text, KaTeX, HTML to PDF, HTML to Image, vanilla JS, Pakistan" name="keywords"/>
+<title>Exam Paper Generator</title>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" rel="stylesheet"/>
+<script crossorigin="anonymous" defer="" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script crossorigin="anonymous" defer="" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" onload="renderMathInElement(document.body);" src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+<script crossorigin="anonymous" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" referrerpolicy="no-referrer" src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script crossorigin="anonymous" integrity="sha512-BNaRQnYJMnLotFK3NM8uHXYGzzsFg ThackerCzkNWXu6T7b4P/TTbtJgVCFMbTTJ4JttbLCH8XnhoEDsSaDfXhXA==" referrerpolicy="no-referrer" src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
         :root {
             --primary-color: #4CAF50;
             --secondary-color: #2196F3;
@@ -324,109 +325,103 @@
             }
         }
     </style>
-</head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Exam Paper Generator</h1>
-            <div class="header-actions">
-                <button class="secondary" onclick="exportData()">Backup Data</button>
-                <input type="file" id="importDataInput" accept="application/json" style="display: none;" onchange="importData(event)">
-                <button class="secondary" onclick="document.getElementById('importDataInput').click()">Restore Data</button>
-            </div>
-        </header>
-
-        <main class="main-content">
-            <aside>
-                <div class="question-bank">
-                    <h2>Question Bank</h2>
-                    <div class="form-group">
-                        <label for="questionText">Question Text</label>
-                        <div class="editor-controls">
-                            <button onclick="formatText('bold')">B</button>
-                            <button onclick="formatText('italic')">I</button>
-                            <button onclick="formatText('underline')">U</button>
-                            <button onclick="toggleRTL()">RTL</button>
-                            <button onclick="insertMath()">Math (\(ax^2+bx+c=0\))</button>
-                        </div>
-                        <div id="questionText" class="rich-text-editor" contenteditable="true" data-text-direction="ltr"></div>
-                    </div>
-                    <div class="form-group">
-                        <label for="questionType">Type</label>
-                        <select id="questionType">
-                            <option value="MCQ">MCQ</option>
-                            <option value="Short Answer">Short Answer</option>
-                            <option value="Long Answer">Long Answer</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="questionSubject">Subject</label>
-                        <input type="text" id="questionSubject" placeholder="e.g., Physics">
-                    </div>
-                    <div class="form-group">
-                        <label for="questionMarks">Marks</label>
-                        <input type="number" id="questionMarks" value="5" min="1">
-                    </div>
-                    <button id="addUpdateQuestionBtn" onclick="addUpdateQuestion()">Add Question</button>
-                    <button id="clearFormBtn" onclick="clearQuestionForm()" class="secondary">Clear Form</button>
-
-                    <h3 class="mt-20">Existing Questions</h3>
-                    <ul id="questionList" class="question-list">
-                        <!-- Questions will be loaded here -->
-                    </ul>
-                    <div class="sample-data-section">
-                        <button onclick="loadSampleData()">Load Sample Questions</button>
-                    </div>
-                </div>
-            </aside>
-
-            <section>
-                <div class="paper-creation mb-20">
-                    <h2>Create New Paper</h2>
-                    <div class="form-group">
-                        <label for="schoolName">School Name</label>
-                        <input type="text" id="schoolName" value="Government High School, Lahore">
-                    </div>
-                    <div class="form-group">
-                        <label for="examTitle">Exam Title</label>
-                        <input type="text" id="examTitle" value="Mid-Term Examination 2025">
-                    </div>
-                    <div class="form-group">
-                        <label for="paperSubject">Subject</label>
-                        <input type="text" id="paperSubject" value="Mathematics">
-                    </div>
-                    <div class="form-group">
-                        <label for="totalMarks">Total Marks</label>
-                        <input type="number" id="totalMarks" value="100" min="1">
-                    </div>
-                    <div class="form-group">
-                        <label for="examDuration">Duration (minutes)</label>
-                        <input type="number" id="examDuration" value="180" min="1">
-                    </div>
-
-                    <h3 class="mt-20">Questions for Paper</h3>
-                    <ul id="paperQuestionsList" class="paper-questions">
-                        <!-- Selected questions will be added here -->
-                    </ul>
-                    <button onclick="generatePaperPreview()">Generate Paper</button>
-                    <button class="danger" onclick="clearPaperQuestions()">Clear Paper</button>
-                </div>
-
-                <div class="preview-section">
-                    <h2>Live Preview</h2>
-                    <div id="livePaperPreview" class="live-preview-content">
-                        <!-- Paper preview will be rendered here -->
-                    </div>
-                    <div class="controls-bottom flex-end">
-                        <button class="secondary" onclick="exportPaper('pdf')">Export as PDF</button>
-                        <button class="secondary" onclick="exportPaper('image')">Export as Image</button>
-                    </div>
-                </div>
-            </section>
-        </main>
-    </div>
-
-    <script>
+<div class="container">
+<header>
+<h1>Exam Paper Generator</h1>
+<div class="header-actions">
+<button class="secondary" onclick="exportData()">Backup Data</button>
+<input accept="application/json" id="importDataInput" onchange="importData(event)" style="display: none;" type="file"/>
+<button class="secondary" onclick="document.getElementById('importDataInput').click()">Restore Data</button>
+</div>
+</header>
+<main class="main-content">
+<aside>
+<div class="question-bank">
+<h2>Question Bank</h2>
+<div class="form-group">
+<label for="questionText">Question Text</label>
+<div class="editor-controls">
+<button onclick="formatText('bold')">B</button>
+<button onclick="formatText('italic')">I</button>
+<button onclick="formatText('underline')">U</button>
+<button onclick="toggleRTL()">RTL</button>
+<button onclick="insertMath()">Math (\(ax^2+bx+c=0\))</button>
+</div>
+<div class="rich-text-editor" contenteditable="true" data-text-direction="ltr" id="questionText"></div>
+</div>
+<div class="form-group">
+<label for="questionType">Type</label>
+<select id="questionType">
+<option value="MCQ">MCQ</option>
+<option value="Short Answer">Short Answer</option>
+<option value="Long Answer">Long Answer</option>
+</select>
+</div>
+<div class="form-group">
+<label for="questionSubject">Subject</label>
+<input id="questionSubject" placeholder="e.g., Physics" type="text"/>
+</div>
+<div class="form-group">
+<label for="questionMarks">Marks</label>
+<input id="questionMarks" min="1" type="number" value="5"/>
+</div>
+<button id="addUpdateQuestionBtn" onclick="addUpdateQuestion()">Add Question</button>
+<button class="secondary" id="clearFormBtn" onclick="clearQuestionForm()">Clear Form</button>
+<h3 class="mt-20">Existing Questions</h3>
+<ul class="question-list" id="questionList">
+<!-- Questions will be loaded here -->
+</ul>
+<div class="sample-data-section">
+<button onclick="loadSampleData()">Load Sample Questions</button>
+</div>
+</div>
+</aside>
+<section>
+<div class="paper-creation mb-20">
+<h2>Create New Paper</h2>
+<div class="form-group">
+<label for="schoolName">School Name</label>
+<input id="schoolName" type="text" value="Government High School, Lahore"/>
+</div>
+<div class="form-group">
+<label for="examTitle">Exam Title</label>
+<input id="examTitle" type="text" value="Mid-Term Examination 2025"/>
+</div>
+<div class="form-group">
+<label for="paperSubject">Subject</label>
+<input id="paperSubject" type="text" value="Mathematics"/>
+</div>
+<div class="form-group">
+<label for="totalMarks">Total Marks</label>
+<input id="totalMarks" min="1" type="number" value="100"/>
+</div>
+<div class="form-group">
+<label for="examDuration">Duration (minutes)</label>
+<input id="examDuration" min="1" type="number" value="180"/>
+</div>
+<h3 class="mt-20">Questions for Paper</h3>
+<ul class="paper-questions" id="paperQuestionsList">
+<!-- Selected questions will be added here -->
+</ul>
+<button onclick="generatePaperPreview()">Generate Paper</button>
+<button class="danger" onclick="clearPaperQuestions()">Clear Paper</button>
+</div>
+<div class="preview-section">
+<h2>Live Preview</h2>
+<div class="live-preview-content" id="livePaperPreview">
+<!-- Paper preview will be rendered here -->
+</div>
+<div class="controls-bottom flex-end">
+<button class="secondary" onclick="exportPaper('pdf')">Export as PDF</button>
+<button class="secondary" onclick="exportPaper('image')">Export as Image</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<script>
         const DB_NAME = 'ExamPaperDB';
         const DB_VERSION = 1;
         const OBJECT_STORE_NAME = 'questions';
@@ -859,5 +854,5 @@
             }
         }
     </script>
-</body>
+<script src="./pwa-register.js" type="module"></script></body>
 </html>

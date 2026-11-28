@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+
+<html dir="ltr" lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-lang-key="appTitle">Paper Making Software</title>
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title data-lang-key="appTitle">Paper Making Software</title>
+<style>
         :root {
             --primary-bg: #ffffff;
             --secondary-bg: #f8f9fa;
@@ -494,163 +495,150 @@
         }
 
     </style>
-</head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
 <body data-theme="light">
-
-    <div class="toolbar">
-        <button id="new-doc" data-lang-key="newDocTooltip" title="New Document">📄</button>
-        <button id="save-doc" data-lang-key="saveDocTooltip" title="Save Document">💾</button>
-        <button id="print-doc" data-lang-key="printPdfTooltip" title="Print / Save as PDF">🖨️</button>
-        <div class="separator"></div>
-        <button data-command="bold" title="Bold"><b>B</b></button>
-        <button data-command="italic" title="Italic"><i>I</i></button>
-        <button data-command="underline" title="Underline"><u>U</u></button>
-        <div class="separator"></div>
-        <select data-command="formatBlock" title="Heading">
-            <option value="P" data-lang-key="paragraph">Paragraph</option>
-            <option value="H1">H1</option>
-            <option value="H2">H2</option>
-            <option value="H3">H3</option>
-            <option value="H4">H4</option>
-            <option value="H5">H5</option>
-            <option value="H6">H6</option>
-        </select>
-        <button data-command="insertUnorderedList" title="Bulleted List">UL</button>
-        <button data-command="insertOrderedList" title="Numbered List">OL</button>
-        <div class="separator"></div>
-        <button data-command="justifyLeft" title="Align Left">Left</button>
-        <button data-command="justifyCenter" title="Align Center">Center</button>
-        <button data-command="justifyRight" title="Align Right">Right</button>
-        <button data-command="justifyFull" title="Justify">Justify</button>
-        <div class="separator"></div>
-        <label for="font-color" style="font-size:0.8em; margin-left: 5px;" data-lang-key="colorLabel">Color:</label>
-        <input type="color" id="font-color" data-command="foreColor" title="Font Color" value="#000000">
-        <label for="image-upload" style="font-size:0.8em; margin-left: 5px;" data-lang-key="imageLabel">Image:</label>
-        <button id="insert-image-btn" title="Insert Image">🖼️</button>
-        <input type="file" id="image-upload" accept="image/*" style="display: none;">
-         <div class="separator"></div>
-         <button id="toggle-dark-mode" title="Toggle Dark Mode">🌙</button>
-         <button id="toggle-language" title="Toggle Language">Ur</button>
-    </div>
-
-    <div class="main-content">
-        <div class="sidebar">
-            <div class="sidebar-section">
-                 <h3 data-lang-key="draftsTitle">Drafts</h3>
-                 <input type="search" id="search-drafts" placeholder="Search drafts..." data-lang-key="searchPlaceholder">
-                 <ul id="drafts-list">
-                     </ul>
-            </div>
-
-            <div class="sidebar-section">
-                <h3 data-lang-key="docInfoTitle">Document Info</h3>
-                <label for="doc-title" data-lang-key="titleLabel">Title:</label>
-                <input type="text" id="doc-title" placeholder="Document Title">
-                <label for="doc-author" data-lang-key="authorLabel">Author:</label>
-                <input type="text" id="doc-author" placeholder="Author Name">
-                <label for="doc-date" data-lang-key="dateLabel">Date:</label>
-                <input type="date" id="doc-date">
-            </div>
-
-             <div class="sidebar-section">
-                 <h3 data-lang-key="settingsTitle">Settings</h3>
-                 <label for="font-family-select" data-lang-key="fontFamilyLabel">Font Family:</label>
-                 <select id="font-family-select">
-                     <option value="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Sans Serif (Default)</option>
-                     <option value="'Times New Roman', Times, serif">Serif</option>
-                     <option value="'Courier New', Courier, monospace">Monospace</option>
-                     <option value="'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif">Urdu Nastaliq</option>
-                     <option value="Arial, sans-serif">Arial</option>
-                     <option value="Georgia, serif">Georgia</option>
-                 </select>
-                 <label for="font-size-input" data-lang-key="fontSizeLabel">Font Size (px):</label>
-                 <input type="number" id="font-size-input" value="16" min="8" max="72">
-                 <label for="line-height-input" data-lang-key="lineHeightLabel">Line Spacing:</label>
-                 <input type="number" id="line-height-input" value="1.6" min="1" max="3" step="0.1">
-             </div>
-
-             <div class="sidebar-section">
-                 <h3 data-lang-key="headerFooterTitle">Header/Footer</h3>
-                 <label for="header-left" data-lang-key="headerLeftLabel">Header Left:</label>
-                 <input type="text" id="header-left" placeholder="e.g., School Name">
-                 <label for="header-right" data-lang-key="headerRightLabel">Header Right:</label>
-                 <input type="text" id="header-right" placeholder="e.g., Class">
-                 <label for="footer-left" data-lang-key="footerLeftLabel">Footer Left:</label>
-                 <input type="text" id="footer-left" placeholder="e.g., Logo Placeholder">
-                 <label for="footer-right" data-lang-key="footerRightLabel">Footer Right:</label>
-                 <input type="text" id="footer-right" placeholder="e.g., Page #">
-             </div>
-
-             <div class="sidebar-section">
-                 <h3 data-lang-key="backupRestoreTitle">Backup/Restore</h3>
-                 <button id="backup-data" data-lang-key="backupButton">Backup Data</button>
-                 <label for="restore-file" class="file-label" data-lang-key="restoreLabel">Restore Data</label>
-                 <input type="file" id="restore-file" accept=".json">
-             </div>
-
-             </div>
-
-        <div class="editor-container" id="editor-dropzone">
-            <div class="paper" id="paper-sheet">
-                 <div class="page-header">
-                     <span id="header-left-content"></span>
-                     <span id="header-right-content"></span>
-                 </div>
-                <div id="editor" contenteditable="true" spellcheck="true">
-                    </div>
-                 <div class="page-footer">
-                     <span id="footer-left-content"></span>
-                     <span id="footer-right-content"></span>
-                 </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="statusbar">
-        <span id="word-count" data-lang-key="wordCountText">Words: 0</span>
-        <span id="char-count" data-lang-key="charCountText">Characters: 0</span>
-        <span id="save-status" data-lang-key="statusReady">Ready</span>
-    </div>
-
-    <div id="meta-modal" class="modal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2 data-lang-key="docDetailsTitle">Document Details</h2>
-                <button class="close-button">&times;</button>
-            </div>
-            <div class="modal-body">
-                <label for="modal-doc-title" data-lang-key="titleLabel">Title:</label>
-                <input type="text" id="modal-doc-title" required>
-                <label for="modal-doc-author" data-lang-key="authorLabel">Author:</label>
-                <input type="text" id="modal-doc-author">
-                <label for="modal-doc-date" data-lang-key="dateLabel">Date:</label>
-                <input type="date" id="modal-doc-date">
-                 </div>
-            <div class="modal-footer">
-                <button class="cancel-button" data-lang-key="cancelButton">Cancel</button>
-                <button class="save-button" id="save-meta-button" data-lang-key="saveButton">Save</button>
-            </div>
-        </div>
-    </div>
-
-    <div id="password-modal" class="modal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2 data-lang-key="passwordPromptTitle">Password Required</h2>
-                 <button class="close-button">&times;</button> </div>
-            <div class="modal-body">
-                <label for="prompt-password" data-lang-key="enterPasswordLabel">Enter Password:</label>
-                <input type="password" id="prompt-password" required>
-            </div>
-            <div class="modal-footer">
-                 <button class="cancel-button" data-lang-key="cancelButton">Cancel</button>
-                <button class="save-button" id="submit-password-button" data-lang-key="submitButton">Submit</button>
-            </div>
-        </div>
-    </div>
-
-
-    <script>
+<div class="toolbar">
+<button data-lang-key="newDocTooltip" id="new-doc" title="New Document">📄</button>
+<button data-lang-key="saveDocTooltip" id="save-doc" title="Save Document">💾</button>
+<button data-lang-key="printPdfTooltip" id="print-doc" title="Print / Save as PDF">🖨️</button>
+<div class="separator"></div>
+<button data-command="bold" title="Bold"><b>B</b></button>
+<button data-command="italic" title="Italic"><i>I</i></button>
+<button data-command="underline" title="Underline"><u>U</u></button>
+<div class="separator"></div>
+<select data-command="formatBlock" title="Heading">
+<option data-lang-key="paragraph" value="P">Paragraph</option>
+<option value="H1">H1</option>
+<option value="H2">H2</option>
+<option value="H3">H3</option>
+<option value="H4">H4</option>
+<option value="H5">H5</option>
+<option value="H6">H6</option>
+</select>
+<button data-command="insertUnorderedList" title="Bulleted List">UL</button>
+<button data-command="insertOrderedList" title="Numbered List">OL</button>
+<div class="separator"></div>
+<button data-command="justifyLeft" title="Align Left">Left</button>
+<button data-command="justifyCenter" title="Align Center">Center</button>
+<button data-command="justifyRight" title="Align Right">Right</button>
+<button data-command="justifyFull" title="Justify">Justify</button>
+<div class="separator"></div>
+<label data-lang-key="colorLabel" for="font-color" style="font-size:0.8em; margin-left: 5px;">Color:</label>
+<input data-command="foreColor" id="font-color" title="Font Color" type="color" value="#000000"/>
+<label data-lang-key="imageLabel" for="image-upload" style="font-size:0.8em; margin-left: 5px;">Image:</label>
+<button id="insert-image-btn" title="Insert Image">🖼️</button>
+<input accept="image/*" id="image-upload" style="display: none;" type="file"/>
+<div class="separator"></div>
+<button id="toggle-dark-mode" title="Toggle Dark Mode">🌙</button>
+<button id="toggle-language" title="Toggle Language">Ur</button>
+</div>
+<div class="main-content">
+<div class="sidebar">
+<div class="sidebar-section">
+<h3 data-lang-key="draftsTitle">Drafts</h3>
+<input data-lang-key="searchPlaceholder" id="search-drafts" placeholder="Search drafts..." type="search"/>
+<ul id="drafts-list">
+</ul>
+</div>
+<div class="sidebar-section">
+<h3 data-lang-key="docInfoTitle">Document Info</h3>
+<label data-lang-key="titleLabel" for="doc-title">Title:</label>
+<input id="doc-title" placeholder="Document Title" type="text"/>
+<label data-lang-key="authorLabel" for="doc-author">Author:</label>
+<input id="doc-author" placeholder="Author Name" type="text"/>
+<label data-lang-key="dateLabel" for="doc-date">Date:</label>
+<input id="doc-date" type="date"/>
+</div>
+<div class="sidebar-section">
+<h3 data-lang-key="settingsTitle">Settings</h3>
+<label data-lang-key="fontFamilyLabel" for="font-family-select">Font Family:</label>
+<select id="font-family-select">
+<option value="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Sans Serif (Default)</option>
+<option value="'Times New Roman', Times, serif">Serif</option>
+<option value="'Courier New', Courier, monospace">Monospace</option>
+<option value="'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif">Urdu Nastaliq</option>
+<option value="Arial, sans-serif">Arial</option>
+<option value="Georgia, serif">Georgia</option>
+</select>
+<label data-lang-key="fontSizeLabel" for="font-size-input">Font Size (px):</label>
+<input id="font-size-input" max="72" min="8" type="number" value="16"/>
+<label data-lang-key="lineHeightLabel" for="line-height-input">Line Spacing:</label>
+<input id="line-height-input" max="3" min="1" step="0.1" type="number" value="1.6"/>
+</div>
+<div class="sidebar-section">
+<h3 data-lang-key="headerFooterTitle">Header/Footer</h3>
+<label data-lang-key="headerLeftLabel" for="header-left">Header Left:</label>
+<input id="header-left" placeholder="e.g., School Name" type="text"/>
+<label data-lang-key="headerRightLabel" for="header-right">Header Right:</label>
+<input id="header-right" placeholder="e.g., Class" type="text"/>
+<label data-lang-key="footerLeftLabel" for="footer-left">Footer Left:</label>
+<input id="footer-left" placeholder="e.g., Logo Placeholder" type="text"/>
+<label data-lang-key="footerRightLabel" for="footer-right">Footer Right:</label>
+<input id="footer-right" placeholder="e.g., Page #" type="text"/>
+</div>
+<div class="sidebar-section">
+<h3 data-lang-key="backupRestoreTitle">Backup/Restore</h3>
+<button data-lang-key="backupButton" id="backup-data">Backup Data</button>
+<label class="file-label" data-lang-key="restoreLabel" for="restore-file">Restore Data</label>
+<input accept=".json" id="restore-file" type="file"/>
+</div>
+</div>
+<div class="editor-container" id="editor-dropzone">
+<div class="paper" id="paper-sheet">
+<div class="page-header">
+<span id="header-left-content"></span>
+<span id="header-right-content"></span>
+</div>
+<div contenteditable="true" id="editor" spellcheck="true">
+</div>
+<div class="page-footer">
+<span id="footer-left-content"></span>
+<span id="footer-right-content"></span>
+</div>
+</div>
+</div>
+</div>
+<div class="statusbar">
+<span data-lang-key="wordCountText" id="word-count">Words: 0</span>
+<span data-lang-key="charCountText" id="char-count">Characters: 0</span>
+<span data-lang-key="statusReady" id="save-status">Ready</span>
+</div>
+<div class="modal" id="meta-modal">
+<div class="modal-content">
+<div class="modal-header">
+<h2 data-lang-key="docDetailsTitle">Document Details</h2>
+<button class="close-button">×</button>
+</div>
+<div class="modal-body">
+<label data-lang-key="titleLabel" for="modal-doc-title">Title:</label>
+<input id="modal-doc-title" required="" type="text"/>
+<label data-lang-key="authorLabel" for="modal-doc-author">Author:</label>
+<input id="modal-doc-author" type="text"/>
+<label data-lang-key="dateLabel" for="modal-doc-date">Date:</label>
+<input id="modal-doc-date" type="date"/>
+</div>
+<div class="modal-footer">
+<button class="cancel-button" data-lang-key="cancelButton">Cancel</button>
+<button class="save-button" data-lang-key="saveButton" id="save-meta-button">Save</button>
+</div>
+</div>
+</div>
+<div class="modal" id="password-modal">
+<div class="modal-content">
+<div class="modal-header">
+<h2 data-lang-key="passwordPromptTitle">Password Required</h2>
+<button class="close-button">×</button> </div>
+<div class="modal-body">
+<label data-lang-key="enterPasswordLabel" for="prompt-password">Enter Password:</label>
+<input id="prompt-password" required="" type="password"/>
+</div>
+<div class="modal-footer">
+<button class="cancel-button" data-lang-key="cancelButton">Cancel</button>
+<button class="save-button" data-lang-key="submitButton" id="submit-password-button">Submit</button>
+</div>
+</div>
+</div>
+<script>
         const editor = document.getElementById('editor');
         const paperSheet = document.getElementById('paper-sheet');
         const draftsList = document.getElementById('drafts-list');
@@ -1683,5 +1671,5 @@
 
 
     </script>
-</body>
+<script src="./pwa-register.js" type="module"></script></body>
 </html>

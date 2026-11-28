@@ -1,52 +1,48 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>EduForge Pro | Academic Examination & Test Paper Creator System</title>
-    <meta name="description" content="Enterprise Academic Examination, Test Paper Generator, and Question Bank Management System for Schools, Colleges, and Universities. Created by Yasin Ullah.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://eduforge-pro-exam-system.app/dashboard">
-    
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="EduForge Pro | Academic Examination & Test Paper Creator System">
-    <meta property="og:description" content="Create, manage, and export professional school and college examination papers with automatic grading rubrics, answer keys, PDF, Word, and Print layouts.">
-    <meta property="og:url" content="https://eduforge-pro-exam-system.app/dashboard">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&h=630&q=80">
-    
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="EduForge Pro | Academic Examination & Test Paper Creator System">
-    <meta name="twitter:description" content="Complete school and college exam paper builder with Question Bank, Auto-Generator, PDF/DOCX export, and multi-column print layouts.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&h=630&q=80">
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css">
-    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.dataTables.min.css">
-    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.2/css/buttons.dataTables.min.css">
-    <link rel="stylesheet" href="https://cdn.datatables.net/colreorder/1.7.0/css/colReorder.dataTables.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
-    <script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
-    <script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
-    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
-    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.print.min.js"></script>
-    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.colVis.min.js"></script>
-    <script src="https://cdn.datatables.net/colreorder/1.7.0/js/dataTables.colReorder.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
-    <script src="https://unpkg.com/just-validate@4.3.0/dist/just-validate.production.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0" name="viewport"/>
+<title>EduForge Pro | Academic Examination &amp; Test Paper Creator System</title>
+<meta content="Enterprise Academic Examination, Test Paper Generator, and Question Bank Management System for Schools, Colleges, and Universities. Created by Yasin Ullah." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://eduforge-pro-exam-system.app/dashboard" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="EduForge Pro | Academic Examination &amp; Test Paper Creator System" property="og:title"/>
+<meta content="Create, manage, and export professional school and college examination papers with automatic grading rubrics, answer keys, PDF, Word, and Print layouts." property="og:description"/>
+<meta content="https://eduforge-pro-exam-system.app/dashboard" property="og:url"/>
+<meta content="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="EduForge Pro | Academic Examination &amp; Test Paper Creator System" name="twitter:title"/>
+<meta content="Complete school and college exam paper builder with Question Bank, Auto-Generator, PDF/DOCX export, and multi-column print layouts." name="twitter:description"/>
+<meta content="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80" name="twitter:image"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.dataTables.min.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/buttons/2.4.2/css/buttons.dataTables.min.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/colreorder/1.7.0/css/colReorder.dataTables.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.print.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.colVis.min.js"></script>
+<script src="https://cdn.datatables.net/colreorder/1.7.0/js/dataTables.colReorder.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://unpkg.com/just-validate@4.3.0/dist/just-validate.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<style>
         :root {
             --font-family: 'Inter', sans-serif;
             --font-size-base: 14px;
@@ -356,1066 +352,990 @@
             }
         }
     </style>
-</head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
 <body class="min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
-
-    <div id="authGateModal" class="fixed inset-0 z-50 bg-slate-900/95 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto">
-        <div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-md w-full overflow-hidden animate__animated animate__fadeInUp animate__faster">
-            <div class="bg-slate-900 text-white px-6 py-5 flex items-center justify-between border-b border-slate-800">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-lg shadow">
-                        <i class="fa-solid fa-graduation-cap"></i>
-                    </div>
-                    <div>
-                        <h2 class="font-bold text-base tracking-tight">EduForge Pro Gateway</h2>
-                        <p class="text-xs text-slate-400">Academic Examination & Paper Security</p>
-                    </div>
-                </div>
-                <span class="px-2.5 py-1 text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 rounded-full border border-emerald-500/30">
+<div class="fixed inset-0 z-50 bg-slate-900/95 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto" id="authGateModal">
+<div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-md w-full overflow-hidden animate__animated animate__fadeInUp animate__faster">
+<div class="bg-slate-900 text-white px-6 py-5 flex items-center justify-between border-b border-slate-800">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-lg shadow">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
+<div>
+<h2 class="font-bold text-base tracking-tight">EduForge Pro Gateway</h2>
+<p class="text-xs text-slate-400">Academic Examination &amp; Paper Security</p>
+</div>
+</div>
+<span class="px-2.5 py-1 text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 rounded-full border border-emerald-500/30">
                     AES-GCM Guard
                 </span>
-            </div>
-
-            <div class="px-6 pt-4 bg-slate-50 border-b border-slate-200 flex gap-2">
-                <button type="button" id="tabBtnLogin" onclick="AppAuth.switchAuthTab('login')" class="touch-target flex-1 py-2.5 text-xs font-bold uppercase tracking-wider border-b-2 border-blue-600 text-blue-600">
+</div>
+<div class="px-6 pt-4 bg-slate-50 border-b border-slate-200 flex gap-2">
+<button class="touch-target flex-1 py-2.5 text-xs font-bold uppercase tracking-wider border-b-2 border-blue-600 text-blue-600" id="tabBtnLogin" onclick="AppAuth.switchAuthTab('login')" type="button">
                     Sign In
                 </button>
-                <button type="button" id="tabBtnRegister" onclick="AppAuth.switchAuthTab('register')" class="touch-target flex-1 py-2.5 text-xs font-bold uppercase tracking-wider border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+<button class="touch-target flex-1 py-2.5 text-xs font-bold uppercase tracking-wider border-b-2 border-transparent text-slate-500 hover:text-slate-800" id="tabBtnRegister" onclick="AppAuth.switchAuthTab('register')" type="button">
                     Register Staff
                 </button>
-            </div>
-
-            <div class="p-6">
-                <form id="loginForm" class="space-y-4" novalidate>
-                    <div>
-                        <label for="loginUsername" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Username / Staff ID</label>
-                        <input type="text" id="loginUsername" name="loginUsername" value="admin" class="w-full touch-target px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Enter username">
-                    </div>
-                    <div>
-                        <label for="loginPassword" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Security Password</label>
-                        <input type="password" id="loginPassword" name="loginPassword" value="Admin@123" class="w-full touch-target px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Min 8 chars + 1 special char">
-                    </div>
-                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
-                        <div class="flex items-center justify-between mb-2">
-                            <label for="loginCaptchaInput" class="text-xs font-semibold text-slate-700 uppercase tracking-wider">Anti-Bot Verification</label>
-                            <button type="button" onclick="AppAuth.generateCaptcha('loginCaptchaCanvas')" class="text-xs text-blue-600 hover:underline font-medium flex items-center gap-1">
-                                <i class="fa-solid fa-rotate"></i> Refresh
+</div>
+<div class="p-6">
+<form class="space-y-4" id="loginForm" novalidate="">
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1" for="loginUsername">Username / Staff ID</label>
+<input class="w-full touch-target px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="loginUsername" name="loginUsername" placeholder="Enter username" type="text" value="admin"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1" for="loginPassword">Security Password</label>
+<input class="w-full touch-target px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="loginPassword" name="loginPassword" placeholder="Min 8 chars + 1 special char" type="password" value="Admin@123"/>
+</div>
+<div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
+<div class="flex items-center justify-between mb-2">
+<label class="text-xs font-semibold text-slate-700 uppercase tracking-wider" for="loginCaptchaInput">Anti-Bot Verification</label>
+<button class="text-xs text-blue-600 hover:underline font-medium flex items-center gap-1" onclick="AppAuth.generateCaptcha('loginCaptchaCanvas')" type="button">
+<i class="fa-solid fa-rotate"></i> Refresh
                             </button>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <canvas id="loginCaptchaCanvas" width="150" height="44" class="rounded border border-slate-300 bg-white shrink-0"></canvas>
-                            <input type="number" id="loginCaptchaInput" name="loginCaptchaInput" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Result?">
-                        </div>
-                    </div>
-                    <div class="bg-blue-50/80 border border-blue-200 rounded-lg p-2.5 text-xs text-blue-900 flex items-center justify-between">
-                        <span><strong>Demo Admin:</strong> admin / Admin@123</span>
-                        <button type="button" onclick="AppAuth.fillDemoCredentials('admin')" class="underline font-semibold text-blue-700">Auto-Fill</button>
-                    </div>
-                    <button type="submit" id="loginSubmitBtn" class="w-full touch-target btn-interactive bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2 focus:ring-2 focus:ring-offset-2 focus:ring-blue-600">
-                        <i class="fa-solid fa-right-to-bracket"></i> Access Examination Suite
+</div>
+<div class="flex items-center gap-3">
+<canvas class="rounded border border-slate-300 bg-white shrink-0" height="44" id="loginCaptchaCanvas" width="150"></canvas>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="loginCaptchaInput" name="loginCaptchaInput" placeholder="Result?" type="number"/>
+</div>
+</div>
+<div class="bg-blue-50/80 border border-blue-200 rounded-lg p-2.5 text-xs text-blue-900 flex items-center justify-between">
+<span><strong>Demo Admin:</strong> admin / Admin@123</span>
+<button class="underline font-semibold text-blue-700" onclick="AppAuth.fillDemoCredentials('admin')" type="button">Auto-Fill</button>
+</div>
+<button class="w-full touch-target btn-interactive bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2 focus:ring-2 focus:ring-offset-2 focus:ring-blue-600" id="loginSubmitBtn" type="submit">
+<i class="fa-solid fa-right-to-bracket"></i> Access Examination Suite
                     </button>
-                </form>
-
-                <form id="registerForm" class="space-y-4 hidden" novalidate>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <div>
-                            <label for="regFullName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Full Name</label>
-                            <input type="text" id="regFullName" name="regFullName" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Dr. Sarah Khan">
-                        </div>
-                        <div>
-                            <label for="regRole" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">System Role</label>
-                            <select id="regRole" name="regRole" class="w-full touch-target">
-                                <option value="Standard User">Examiner / Teacher (Standard)</option>
-                                <option value="Admin">Controller of Exams (Admin)</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div>
-                        <label for="regUsername" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Username</label>
-                        <input type="text" id="regUsername" name="regUsername" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="sarah_examiner">
-                    </div>
-                    <div>
-                        <label for="regPassword" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Password (8+ chars, 1 special)</label>
-                        <input type="password" id="regPassword" name="regPassword" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="e.g. ExamPass#2026">
-                    </div>
-                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
-                        <div class="flex items-center justify-between mb-2">
-                            <label for="regCaptchaInput" class="text-xs font-semibold text-slate-700 uppercase tracking-wider">Math Security CAPTCHA</label>
-                            <button type="button" onclick="AppAuth.generateCaptcha('regCaptchaCanvas')" class="text-xs text-blue-600 hover:underline font-medium">
-                                <i class="fa-solid fa-rotate"></i> Refresh
+</form>
+<form class="space-y-4 hidden" id="registerForm" novalidate="">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1" for="regFullName">Full Name</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="regFullName" name="regFullName" placeholder="Dr. Sarah Khan" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1" for="regRole">System Role</label>
+<select class="w-full touch-target" id="regRole" name="regRole">
+<option value="Standard User">Examiner / Teacher (Standard)</option>
+<option value="Admin">Controller of Exams (Admin)</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1" for="regUsername">Username</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="regUsername" name="regUsername" placeholder="sarah_examiner" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1" for="regPassword">Password (8+ chars, 1 special)</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="regPassword" name="regPassword" placeholder="e.g. ExamPass#2026" type="password"/>
+</div>
+<div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
+<div class="flex items-center justify-between mb-2">
+<label class="text-xs font-semibold text-slate-700 uppercase tracking-wider" for="regCaptchaInput">Math Security CAPTCHA</label>
+<button class="text-xs text-blue-600 hover:underline font-medium" onclick="AppAuth.generateCaptcha('regCaptchaCanvas')" type="button">
+<i class="fa-solid fa-rotate"></i> Refresh
                             </button>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <canvas id="regCaptchaCanvas" width="150" height="44" class="rounded border border-slate-300 bg-white shrink-0"></canvas>
-                            <input type="number" id="regCaptchaInput" name="regCaptchaInput" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Answer">
-                        </div>
-                    </div>
-                    <button type="submit" id="regSubmitBtn" class="w-full touch-target btn-interactive bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2 focus:ring-2 focus:ring-offset-2 focus:ring-emerald-600">
-                        <i class="fa-solid fa-user-plus"></i> Create Faculty Account
+</div>
+<div class="flex items-center gap-3">
+<canvas class="rounded border border-slate-300 bg-white shrink-0" height="44" id="regCaptchaCanvas" width="150"></canvas>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="regCaptchaInput" name="regCaptchaInput" placeholder="Answer" type="number"/>
+</div>
+</div>
+<button class="w-full touch-target btn-interactive bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2 focus:ring-2 focus:ring-offset-2 focus:ring-emerald-600" id="regSubmitBtn" type="submit">
+<i class="fa-solid fa-user-plus"></i> Create Faculty Account
                     </button>
-                </form>
-            </div>
-        </div>
-    </div>
-
-    <div id="tenantRenewalBanner" class="bg-amber-500 text-slate-950 px-4 py-2 text-xs font-semibold flex items-center justify-between hidden no-print">
-        <div class="flex items-center gap-2">
-            <i class="fa-solid fa-triangle-exclamation text-sm"></i>
-            <span>Academic Institutional License Warning: Your tenant subscription cycle is approaching renewal. Backup all exam repositories immediately.</span>
-        </div>
-        <button type="button" onclick="AppAuth.renewTenantLicense()" class="px-3 py-1 bg-slate-900 text-white rounded text-xs font-bold hover:bg-slate-800">
+</form>
+</div>
+</div>
+</div>
+<div class="bg-amber-500 text-slate-950 px-4 py-2 text-xs font-semibold flex items-center justify-between hidden no-print" id="tenantRenewalBanner">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-triangle-exclamation text-sm"></i>
+<span>Academic Institutional License Warning: Your tenant subscription cycle is approaching renewal. Backup all exam repositories immediately.</span>
+</div>
+<button class="px-3 py-1 bg-slate-900 text-white rounded text-xs font-bold hover:bg-slate-800" onclick="AppAuth.renewTenantLicense()" type="button">
             Renew License Key
         </button>
-    </div>
-
-    <header id="topHeaderBar" class="theme-header sticky top-0 z-30 border-b border-slate-800 shadow-sm no-print">
-        <div class="max-w-[1920px] mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
-                <a href="/dashboard" onclick="AppRouter.navigate('/dashboard', event)" class="flex items-center gap-2.5 focus:outline-none focus:ring-2 focus:ring-blue-400 rounded-lg p-1">
-                    <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center text-white shadow-inner">
-                        <i class="fa-solid fa-file-signature text-lg"></i>
-                    </div>
-                    <div>
-                        <div class="flex items-center gap-2">
-                            <span class="font-bold text-base tracking-tight leading-none">EduForge Pro</span>
-                            <span class="hidden sm:inline-block text-[10px] font-mono uppercase px-2 py-0.5 bg-blue-500/20 text-blue-300 border border-blue-400/30 rounded">v4.2 Enterprise</span>
-                        </div>
-                        <p id="headerInstName" class="text-[11px] opacity-75 truncate max-w-[180px] sm:max-w-[300px]">Oxford Grammar & Science College</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="flex items-center gap-2 sm:gap-3">
-                <button type="button" onclick="AppBuilder.openAutoGeneratorModal()" class="touch-target btn-interactive px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm focus:outline-none focus:ring-2 focus:ring-emerald-400" title="Smart Auto Paper Generator">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i>
-                    <span class="hidden md:inline">Auto-Generate Paper</span>
-                </button>
-
-                <button type="button" onclick="AppRouter.navigate('/builder', event)" class="touch-target btn-interactive px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400" title="Open Live Paper Studio">
-                    <i class="fa-solid fa-print"></i>
-                    <span class="hidden sm:inline">Paper Studio</span>
-                    <span id="headerActiveQCount" class="px-1.5 py-0.5 text-[10px] bg-white/20 rounded-full font-mono">0</span>
-                </button>
-
-                <div class="h-6 w-px bg-slate-700 hidden sm:block"></div>
-
-                <div class="flex items-center gap-2 bg-slate-800/90 border border-slate-700 rounded-lg px-2.5 py-1.5">
-                    <div class="text-right hidden xl:block">
-                        <div id="currentUserNameDisplay" class="text-xs font-semibold leading-tight">Prof. Yasin Ullah</div>
-                        <div class="flex items-center justify-end gap-1.5">
-                            <span id="currentUserRoleBadge" class="text-[10px] text-emerald-400 font-mono">Admin</span>
-                            <span class="text-[10px] opacity-60 font-mono" id="sessionTimerDisplay" title="Idle Session Timeout">40:00</span>
-                        </div>
-                    </div>
-                    <button type="button" onclick="AppAuth.openPasswordModal()" class="touch-target w-9 h-9 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-200 flex items-center justify-center text-xs focus:ring-2 focus:ring-blue-400" title="Change Security Password">
-                        <i class="fa-solid fa-key"></i>
-                    </button>
-                    <button type="button" onclick="AppAuth.logout()" class="touch-target w-9 h-9 rounded-lg bg-rose-600/20 hover:bg-rose-600 text-rose-300 hover:text-white border border-rose-500/30 flex items-center justify-center text-xs transition-colors focus:ring-2 focus:ring-rose-400" title="Lock & Sign Out">
-                        <i class="fa-solid fa-power-off"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="flex-1 flex flex-col lg:flex-row max-w-[1920px] w-full mx-auto relative">
-        
-        <nav id="unifiedNav" class="theme-sidebar lg:w-64 lg:shrink-0 lg:border-r lg:border-slate-800 lg:min-h-[calc(100vh-4rem)] lg:p-3 lg:flex lg:flex-col lg:justify-between no-print" aria-label="Main Application Navigation">
-            <div class="flex flex-row lg:flex-col w-full justify-around lg:justify-start lg:space-y-1.5">
-                <a href="/dashboard" data-route="/dashboard" onclick="AppRouter.navigate('/dashboard', event)" class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400">
-                    <i class="fa-solid fa-chart-pie text-base lg:w-5 text-center"></i>
-                    <span>Dashboard</span>
-                </a>
-                <a href="/builder" data-route="/builder" onclick="AppRouter.navigate('/builder', event)" class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400">
-                    <i class="fa-solid fa-file-pen text-base lg:w-5 text-center"></i>
-                    <span>Paper Studio</span>
-                </a>
-                <a href="/questions" data-route="/questions" onclick="AppRouter.navigate('/questions', event)" class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400">
-                    <i class="fa-solid fa-database text-base lg:w-5 text-center"></i>
-                    <span>Question Bank</span>
-                </a>
-                <a href="/papers" data-route="/papers" onclick="AppRouter.navigate('/papers', event)" class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400">
-                    <i class="fa-solid fa-folder-open text-base lg:w-5 text-center"></i>
-                    <span>Saved Papers</span>
-                </a>
-                <a href="/settings" data-route="/settings" onclick="AppRouter.navigate('/settings', event)" class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400">
-                    <i class="fa-solid fa-sliders text-base lg:w-5 text-center"></i>
-                    <span>UI & Vault</span>
-                </a>
-            </div>
-
-            <div class="hidden lg:block pt-4 mt-6 border-t border-slate-700/70 space-y-3">
-                <div class="bg-slate-800/70 rounded-lg p-3 border border-slate-700/80">
-                    <div class="flex items-center justify-between text-xs mb-1">
-                        <span class="opacity-75">Role Access Mode</span>
-                        <button type="button" onclick="AppAuth.toggleRoleQuick()" class="text-[11px] text-blue-400 hover:underline font-semibold">Switch Role</button>
-                    </div>
-                    <p id="sidebarRoleDesc" class="text-[11px] text-slate-300 leading-relaxed">Full Controller permissions enabled (Create, Delete, Encrypt Backup).</p>
-                </div>
-
-                <div class="bg-slate-800/70 rounded-lg p-3 border border-slate-700/80">
-                    <div class="flex items-center justify-between text-xs mb-1.5">
-                        <span class="opacity-75 font-medium">Auto-Backup Status</span>
-                        <span id="sidebarBackupBadge" class="px-1.5 py-0.5 text-[10px] bg-emerald-500/20 text-emerald-300 rounded">Active</span>
-                    </div>
-                    <p id="sidebarLastBackupTime" class="text-[11px] opacity-75 font-mono truncate">Last: Verified Today</p>
-                </div>
-            </div>
-        </nav>
-
-        <main id="mainWorkspace" class="flex-1 p-3 sm:p-5 lg:p-6 pb-24 lg:pb-8 overflow-x-hidden">
-            
-            <section id="view-dashboard" class="route-view space-y-6 animate__animated animate__fadeIn animate__faster">
-                <div class="tkinter-panel p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 border-l-4 border-l-blue-600">
-                    <div>
-                        <div class="flex items-center gap-2">
-                            <span class="px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider bg-blue-100 text-blue-800 rounded">Academic Command Center</span>
-                            <span id="currentRouteBadge" class="text-xs font-mono text-slate-500">/dashboard</span>
-                        </div>
-                        <h1 class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">School & College Examination Paper Suite</h1>
-                        <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Design standardized board exams, college term papers, OMR objective tests, and marking schemes with one-click PDF, MS Word (.doc), and Print exports.</p>
-                    </div>
-                    <div class="flex flex-wrap items-center gap-2.5">
-                        <button type="button" onclick="AppQuestionBank.openQuestionModal()" class="touch-target btn-interactive px-4 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm focus:ring-2 focus:ring-slate-600">
-                            <i class="fa-solid fa-plus-circle"></i> Add New Question
+</div>
+<header class="theme-header sticky top-0 z-30 border-b border-slate-800 shadow-sm no-print" id="topHeaderBar">
+<div class="max-w-[1920px] mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-2.5 focus:outline-none focus:ring-2 focus:ring-blue-400 rounded-lg p-1" href="/dashboard" onclick="AppRouter.navigate('/dashboard', event)">
+<div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center text-white shadow-inner">
+<i class="fa-solid fa-file-signature text-lg"></i>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-bold text-base tracking-tight leading-none">EduForge Pro</span>
+<span class="hidden sm:inline-block text-[10px] font-mono uppercase px-2 py-0.5 bg-blue-500/20 text-blue-300 border border-blue-400/30 rounded">v4.2 Enterprise</span>
+</div>
+<p class="text-[11px] opacity-75 truncate max-w-[180px] sm:max-w-[300px]" id="headerInstName">Oxford Grammar &amp; Science College</p>
+</div>
+</a>
+</div>
+<div class="flex items-center gap-2 sm:gap-3">
+<button class="touch-target btn-interactive px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm focus:outline-none focus:ring-2 focus:ring-emerald-400" onclick="AppBuilder.openAutoGeneratorModal()" title="Smart Auto Paper Generator" type="button">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+<span class="hidden md:inline">Auto-Generate Paper</span>
+</button>
+<button class="touch-target btn-interactive px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400" onclick="AppRouter.navigate('/builder', event)" title="Open Live Paper Studio" type="button">
+<i class="fa-solid fa-print"></i>
+<span class="hidden sm:inline">Paper Studio</span>
+<span class="px-1.5 py-0.5 text-[10px] bg-white/20 rounded-full font-mono" id="headerActiveQCount">0</span>
+</button>
+<div class="h-6 w-px bg-slate-700 hidden sm:block"></div>
+<div class="flex items-center gap-2 bg-slate-800/90 border border-slate-700 rounded-lg px-2.5 py-1.5">
+<div class="text-right hidden xl:block">
+<div class="text-xs font-semibold leading-tight" id="currentUserNameDisplay">Prof. Yasin Ullah</div>
+<div class="flex items-center justify-end gap-1.5">
+<span class="text-[10px] text-emerald-400 font-mono" id="currentUserRoleBadge">Admin</span>
+<span class="text-[10px] opacity-60 font-mono" id="sessionTimerDisplay" title="Idle Session Timeout">40:00</span>
+</div>
+</div>
+<button class="touch-target w-9 h-9 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-200 flex items-center justify-center text-xs focus:ring-2 focus:ring-blue-400" onclick="AppAuth.openPasswordModal()" title="Change Security Password" type="button">
+<i class="fa-solid fa-key"></i>
+</button>
+<button class="touch-target w-9 h-9 rounded-lg bg-rose-600/20 hover:bg-rose-600 text-rose-300 hover:text-white border border-rose-500/30 flex items-center justify-center text-xs transition-colors focus:ring-2 focus:ring-rose-400" onclick="AppAuth.logout()" title="Lock &amp; Sign Out" type="button">
+<i class="fa-solid fa-power-off"></i>
+</button>
+</div>
+</div>
+</div>
+</header>
+<div class="flex-1 flex flex-col lg:flex-row max-w-[1920px] w-full mx-auto relative">
+<nav aria-label="Main Application Navigation" class="theme-sidebar lg:w-64 lg:shrink-0 lg:border-r lg:border-slate-800 lg:min-h-[calc(100vh-4rem)] lg:p-3 lg:flex lg:flex-col lg:justify-between no-print" id="unifiedNav">
+<div class="flex flex-row lg:flex-col w-full justify-around lg:justify-start lg:space-y-1.5">
+<a class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400" data-route="/dashboard" href="/dashboard" onclick="AppRouter.navigate('/dashboard', event)">
+<i class="fa-solid fa-chart-pie text-base lg:w-5 text-center"></i>
+<span>Dashboard</span>
+</a>
+<a class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400" data-route="/builder" href="/builder" onclick="AppRouter.navigate('/builder', event)">
+<i class="fa-solid fa-file-pen text-base lg:w-5 text-center"></i>
+<span>Paper Studio</span>
+</a>
+<a class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400" data-route="/questions" href="/questions" onclick="AppRouter.navigate('/questions', event)">
+<i class="fa-solid fa-database text-base lg:w-5 text-center"></i>
+<span>Question Bank</span>
+</a>
+<a class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400" data-route="/papers" href="/papers" onclick="AppRouter.navigate('/papers', event)">
+<i class="fa-solid fa-folder-open text-base lg:w-5 text-center"></i>
+<span>Saved Papers</span>
+</a>
+<a class="nav-item touch-target flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-1 lg:gap-3 px-2 lg:px-3.5 py-2 lg:py-3 rounded-lg text-[11px] lg:text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-blue-400" data-route="/settings" href="/settings" onclick="AppRouter.navigate('/settings', event)">
+<i class="fa-solid fa-sliders text-base lg:w-5 text-center"></i>
+<span>UI &amp; Vault</span>
+</a>
+</div>
+<div class="hidden lg:block pt-4 mt-6 border-t border-slate-700/70 space-y-3">
+<div class="bg-slate-800/70 rounded-lg p-3 border border-slate-700/80">
+<div class="flex items-center justify-between text-xs mb-1">
+<span class="opacity-75">Role Access Mode</span>
+<button class="text-[11px] text-blue-400 hover:underline font-semibold" onclick="AppAuth.toggleRoleQuick()" type="button">Switch Role</button>
+</div>
+<p class="text-[11px] text-slate-300 leading-relaxed" id="sidebarRoleDesc">Full Controller permissions enabled (Create, Delete, Encrypt Backup).</p>
+</div>
+<div class="bg-slate-800/70 rounded-lg p-3 border border-slate-700/80">
+<div class="flex items-center justify-between text-xs mb-1.5">
+<span class="opacity-75 font-medium">Auto-Backup Status</span>
+<span class="px-1.5 py-0.5 text-[10px] bg-emerald-500/20 text-emerald-300 rounded" id="sidebarBackupBadge">Active</span>
+</div>
+<p class="text-[11px] opacity-75 font-mono truncate" id="sidebarLastBackupTime">Last: Verified Today</p>
+</div>
+</div>
+</nav>
+<main class="flex-1 p-3 sm:p-5 lg:p-6 pb-24 lg:pb-8 overflow-x-hidden" id="mainWorkspace">
+<section class="route-view space-y-6 animate__animated animate__fadeIn animate__faster" id="view-dashboard">
+<div class="tkinter-panel p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 border-l-4 border-l-blue-600">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider bg-blue-100 text-blue-800 rounded">Academic Command Center</span>
+<span class="text-xs font-mono text-slate-500" id="currentRouteBadge">/dashboard</span>
+</div>
+<h1 class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">School &amp; College Examination Paper Suite</h1>
+<p class="text-xs sm:text-sm text-slate-600 mt-0.5">Design standardized board exams, college term papers, OMR objective tests, and marking schemes with one-click PDF, MS Word (.doc), and Print exports.</p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5">
+<button class="touch-target btn-interactive px-4 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm focus:ring-2 focus:ring-slate-600" onclick="AppQuestionBank.openQuestionModal()" type="button">
+<i class="fa-solid fa-plus-circle"></i> Add New Question
                         </button>
-                        <button type="button" onclick="AppBuilder.createNewBlankPaper()" class="touch-target btn-interactive px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm focus:ring-2 focus:ring-blue-500">
-                            <i class="fa-solid fa-file-circle-plus"></i> New Exam Paper
+<button class="touch-target btn-interactive px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm focus:ring-2 focus:ring-blue-500" onclick="AppBuilder.createNewBlankPaper()" type="button">
+<i class="fa-solid fa-file-circle-plus"></i> New Exam Paper
                         </button>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-                    <div class="tkinter-panel p-4 flex items-center justify-between">
-                        <div>
-                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Total Question Bank</p>
-                            <h3 id="statTotalQuestions" class="text-2xl font-bold text-slate-900 mt-1">4</h3>
-                            <p class="text-xs text-emerald-600 font-medium mt-1"><i class="fa-solid fa-check-double"></i> Multi-Subject Indexed</p>
-                        </div>
-                        <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center text-xl">
-                            <i class="fa-solid fa-layer-group"></i>
-                        </div>
-                    </div>
-
-                    <div class="tkinter-panel p-4 flex items-center justify-between">
-                        <div>
-                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Saved Exam Papers</p>
-                            <h3 id="statTotalPapers" class="text-2xl font-bold text-slate-900 mt-1">4</h3>
-                            <p class="text-xs text-blue-600 font-medium mt-1"><i class="fa-solid fa-file-shield"></i> Ready for Print / Export</p>
-                        </div>
-                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-600 flex items-center justify-center text-xl">
-                            <i class="fa-solid fa-book-open-reader"></i>
-                        </div>
-                    </div>
-
-                    <div class="tkinter-panel p-4 flex items-center justify-between">
-                        <div>
-                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Active Paper Marks</p>
-                            <h3 id="statCurrentPaperMarks" class="text-2xl font-bold text-slate-900 mt-1">0</h3>
-                            <p id="statCurrentPaperQCount" class="text-xs text-amber-600 font-medium mt-1">0 Questions Selected</p>
-                        </div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center text-xl">
-                            <i class="fa-solid fa-scale-balanced"></i>
-                        </div>
-                    </div>
-
-                    <div class="tkinter-panel p-4 flex items-center justify-between">
-                        <div>
-                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Encrypted Vault</p>
-                            <h3 id="statBackupFreq" class="text-lg font-bold text-slate-900 mt-1">Daily Auto-Guard</h3>
-                            <button type="button" onclick="AppBackup.exportEncryptedBackup()" class="text-xs text-purple-600 hover:underline font-semibold mt-1 flex items-center gap-1">
-                                <i class="fa-solid fa-download"></i> Instant JSON Vault
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+<div class="tkinter-panel p-4 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Total Question Bank</p>
+<h3 class="text-2xl font-bold text-slate-900 mt-1" id="statTotalQuestions">4</h3>
+<p class="text-xs text-emerald-600 font-medium mt-1"><i class="fa-solid fa-check-double"></i> Multi-Subject Indexed</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center text-xl">
+<i class="fa-solid fa-layer-group"></i>
+</div>
+</div>
+<div class="tkinter-panel p-4 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Saved Exam Papers</p>
+<h3 class="text-2xl font-bold text-slate-900 mt-1" id="statTotalPapers">4</h3>
+<p class="text-xs text-blue-600 font-medium mt-1"><i class="fa-solid fa-file-shield"></i> Ready for Print / Export</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-600 flex items-center justify-center text-xl">
+<i class="fa-solid fa-book-open-reader"></i>
+</div>
+</div>
+<div class="tkinter-panel p-4 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Active Paper Marks</p>
+<h3 class="text-2xl font-bold text-slate-900 mt-1" id="statCurrentPaperMarks">0</h3>
+<p class="text-xs text-amber-600 font-medium mt-1" id="statCurrentPaperQCount">0 Questions Selected</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center text-xl">
+<i class="fa-solid fa-scale-balanced"></i>
+</div>
+</div>
+<div class="tkinter-panel p-4 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Encrypted Vault</p>
+<h3 class="text-lg font-bold text-slate-900 mt-1" id="statBackupFreq">Daily Auto-Guard</h3>
+<button class="text-xs text-purple-600 hover:underline font-semibold mt-1 flex items-center gap-1" onclick="AppBackup.exportEncryptedBackup()" type="button">
+<i class="fa-solid fa-download"></i> Instant JSON Vault
                             </button>
-                        </div>
-                        <div class="w-12 h-12 rounded-xl bg-purple-50 border border-purple-200 text-purple-600 flex items-center justify-center text-xl">
-                            <i class="fa-solid fa-shield-halved"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                    <div class="lg:col-span-2 tkinter-panel p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
-                            <div>
-                                <h2 class="text-base font-bold text-slate-900">Recent Examination Papers Repository</h2>
-                                <p class="text-xs text-slate-500">Click "Load in Studio" to preview, print, or export any exam paper to PDF/Word.</p>
-                            </div>
-                            <button type="button" onclick="AppRouter.navigate('/papers', event)" class="touch-target px-3 py-1.5 text-xs font-semibold text-blue-600 bg-blue-50 hover:bg-blue-100 rounded-lg border border-blue-200">
+</div>
+<div class="w-12 h-12 rounded-xl bg-purple-50 border border-purple-200 text-purple-600 flex items-center justify-center text-xl">
+<i class="fa-solid fa-shield-halved"></i>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 tkinter-panel p-4 sm:p-5">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
+<div>
+<h2 class="text-base font-bold text-slate-900">Recent Examination Papers Repository</h2>
+<p class="text-xs text-slate-500">Click "Load in Studio" to preview, print, or export any exam paper to PDF/Word.</p>
+</div>
+<button class="touch-target px-3 py-1.5 text-xs font-semibold text-blue-600 bg-blue-50 hover:bg-blue-100 rounded-lg border border-blue-200" onclick="AppRouter.navigate('/papers', event)" type="button">
                                 View Full Archive <i class="fa-solid fa-arrow-right ml-1"></i>
-                            </button>
-                        </div>
-                        <div class="overflow-x-auto">
-                            <table id="dashboardPapersTable" class="w-full text-left border-collapse display responsive nowrap" style="width:100%">
-                                <thead>
-                                    <tr>
-                                        <th>Exam Title & Code</th>
-                                        <th>Class / Grade</th>
-                                        <th>Subject</th>
-                                        <th>Marks & Time</th>
-                                        <th>Actions</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="dashboardPapersTbody"></tbody>
-                            </table>
-                        </div>
-                    </div>
-
-                    <div class="tkinter-panel p-4 sm:p-5 flex flex-col justify-between space-y-4">
-                        <div>
-                            <h2 class="text-base font-bold text-slate-900 pb-3 mb-3 border-b border-slate-200 flex items-center gap-2">
-                                <i class="fa-solid fa-bolt text-amber-500"></i> Quick Academic Workflows
+</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse display responsive nowrap" id="dashboardPapersTable" style="width:100%">
+<thead>
+<tr>
+<th>Exam Title &amp; Code</th>
+<th>Class / Grade</th>
+<th>Subject</th>
+<th>Marks &amp; Time</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="dashboardPapersTbody"></tbody>
+</table>
+</div>
+</div>
+<div class="tkinter-panel p-4 sm:p-5 flex flex-col justify-between space-y-4">
+<div>
+<h2 class="text-base font-bold text-slate-900 pb-3 mb-3 border-b border-slate-200 flex items-center gap-2">
+<i class="fa-solid fa-bolt text-amber-500"></i> Quick Academic Workflows
                             </h2>
-                            <div class="space-y-2.5">
-                                <button type="button" onclick="AppBuilder.openAutoGeneratorModal()" class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
-                                    <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                                        <i class="fa-solid fa-wand-magic-sparkles"></i>
-                                    </div>
-                                    <div>
-                                        <div class="text-xs font-bold text-slate-900">Smart Blueprint Paper Generator</div>
-                                        <div class="text-[11px] text-slate-500">Auto-pick MCQs, Short & Long questions by difficulty ratio</div>
-                                    </div>
-                                </button>
-
-                                <button type="button" onclick="AppBuilder.exportWithTeacherKey()" class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
-                                    <div class="w-10 h-10 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
-                                        <i class="fa-solid fa-key"></i>
-                                    </div>
-                                    <div>
-                                        <div class="text-xs font-bold text-slate-900">Generate Examiner Answer Key & Rubric</div>
-                                        <div class="text-[11px] text-slate-500">Toggle solutions and grading criteria on live paper</div>
-                                    </div>
-                                </button>
-
-                                <button type="button" onclick="AppBuilder.shuffleCurrentPaperQuestions()" class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
-                                    <div class="w-10 h-10 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
-                                        <i class="fa-solid fa-shuffle"></i>
-                                    </div>
-                                    <div>
-                                        <div class="text-xs font-bold text-slate-900">Create Set-A / Set-B Anti-Cheating Shuffle</div>
-                                        <div class="text-[11px] text-slate-500">Randomize question order & switch paper version code</div>
-                                    </div>
-                                </button>
-
-                                <button type="button" onclick="AppRouter.navigate('/settings', event)" class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
-                                    <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
-                                        <i class="fa-solid fa-building-columns"></i>
-                                    </div>
-                                    <div>
-                                        <div class="text-xs font-bold text-slate-900">Institution Logo & Header Branding</div>
-                                        <div class="text-[11px] text-slate-500">Upload school crest (<100KB auto-compressed) & watermark</div>
-                                    </div>
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-900 text-white p-3.5 rounded-lg">
-                            <div class="flex items-center justify-between text-xs font-semibold mb-1">
-                                <span>Bloom's Taxonomy Coverage</span>
-                                <span class="text-emerald-400 font-mono">Balanced</span>
-                            </div>
-                            <div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden flex">
-                                <div id="barEasy" class="bg-emerald-500 h-full" style="width: 35%" title="Easy / Knowledge"></div>
-                                <div id="barMedium" class="bg-blue-500 h-full" style="width: 45%" title="Medium / Application"></div>
-                                <div id="barHard" class="bg-rose-500 h-full" style="width: 20%" title="Hard / Analytical"></div>
-                            </div>
-                            <div class="flex justify-between text-[10px] text-slate-300 mt-1.5 font-mono">
-                                <span>Easy: <b id="lblEasyPct">35%</b></span>
-                                <span>Medium: <b id="lblMedPct">45%</b></span>
-                                <span>Hard: <b id="lblHardPct">20%</b></span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="view-builder" class="route-view hidden space-y-4 animate__animated animate__fadeIn animate__faster">
-                <div class="tkinter-panel p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3 no-print bg-white sticky top-16 z-20 shadow-md">
-                    <div class="flex items-center gap-2.5">
-                        <span class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-sm">
-                            <i class="fa-solid fa-sliders"></i>
-                        </span>
-                        <div>
-                            <h2 class="text-sm sm:text-base font-bold text-slate-900 leading-tight" id="studioActivePaperTitle">Live Examination Paper Studio</h2>
-                            <p class="text-[11px] text-slate-500">Real-time A4 WYSIWYG Preview • Total Marks: <strong id="studioTotalMarksBadge" class="text-blue-600">0</strong> (<span id="studioTotalQBadge">0</span> Questions)</p>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-wrap items-center gap-2">
-                        <label class="touch-target inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-xs font-semibold text-slate-700 cursor-pointer select-none">
-                            <input type="checkbox" id="toggleAnswerKeyChk" onchange="AppBuilder.renderLivePaper()" class="w-4 h-4 accent-blue-600 rounded">
-                            <span>Answer Key & Rubrics</span>
-                        </label>
-
-                        <button type="button" onclick="AppBuilder.shuffleCurrentPaperQuestions()" class="touch-target btn-interactive px-3 py-2 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold flex items-center gap-1.5" title="Shuffle Questions & Toggle Set A/B">
-                            <i class="fa-solid fa-shuffle text-purple-600"></i>
-                            <span class="hidden sm:inline">Shuffle Set</span>
-                        </button>
-
-                        <button type="button" onclick="AppBuilder.saveCurrentPaperToDB()" id="btnSavePaperStudio" class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-floppy-disk"></i>
-                            <span>Save Paper</span>
-                        </button>
-
-                        <button type="button" onclick="AppBuilder.exportToPDF()" id="btnExportPDF" class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-file-pdf"></i>
-                            <span>PDF</span>
-                        </button>
-
-                        <button type="button" onclick="AppBuilder.exportToWordDoc()" id="btnExportWord" class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-file-word"></i>
-                            <span>Word (.doc)</span>
-                        </button>
-
-                        <button type="button" onclick="AppBuilder.triggerDirectPrint()" class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-print"></i>
-                            <span>Print</span>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
-                    <div id="builderControlsCol" class="xl:col-span-5 space-y-4 no-print">
-                        
-                        <div class="tkinter-panel overflow-hidden">
-                            <div class="bg-slate-100 px-4 py-3 border-b border-slate-200 flex items-center justify-between">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-2">
-                                    <i class="fa-solid fa-heading text-blue-600"></i> 1. Exam Header & Metadata
+<div class="space-y-2.5">
+<button class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all" onclick="AppBuilder.openAutoGeneratorModal()" type="button">
+<div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+</div>
+<div>
+<div class="text-xs font-bold text-slate-900">Smart Blueprint Paper Generator</div>
+<div class="text-[11px] text-slate-500">Auto-pick MCQs, Short &amp; Long questions by difficulty ratio</div>
+</div>
+</button>
+<button class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all" onclick="AppBuilder.exportWithTeacherKey()" type="button">
+<div class="w-10 h-10 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+<i class="fa-solid fa-key"></i>
+</div>
+<div>
+<div class="text-xs font-bold text-slate-900">Generate Examiner Answer Key &amp; Rubric</div>
+<div class="text-[11px] text-slate-500">Toggle solutions and grading criteria on live paper</div>
+</div>
+</button>
+<button class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all" onclick="AppBuilder.shuffleCurrentPaperQuestions()" type="button">
+<div class="w-10 h-10 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+<i class="fa-solid fa-shuffle"></i>
+</div>
+<div>
+<div class="text-xs font-bold text-slate-900">Create Set-A / Set-B Anti-Cheating Shuffle</div>
+<div class="text-[11px] text-slate-500">Randomize question order &amp; switch paper version code</div>
+</div>
+</button>
+<button class="w-full touch-target btn-interactive p-3 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all" onclick="AppRouter.navigate('/settings', event)" type="button">
+<div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
+<i class="fa-solid fa-building-columns"></i>
+</div>
+<div>
+<div class="text-xs font-bold text-slate-900">Institution Logo &amp; Header Branding</div>
+<div class="text-[11px] text-slate-500">Upload school crest (&lt;100KB auto-compressed) &amp; watermark</div>
+</div>
+</button>
+</div>
+</div>
+<div class="bg-slate-900 text-white p-3.5 rounded-lg">
+<div class="flex items-center justify-between text-xs font-semibold mb-1">
+<span>Bloom's Taxonomy Coverage</span>
+<span class="text-emerald-400 font-mono">Balanced</span>
+</div>
+<div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden flex">
+<div class="bg-emerald-500 h-full" id="barEasy" style="width: 35%" title="Easy / Knowledge"></div>
+<div class="bg-blue-500 h-full" id="barMedium" style="width: 45%" title="Medium / Application"></div>
+<div class="bg-rose-500 h-full" id="barHard" style="width: 20%" title="Hard / Analytical"></div>
+</div>
+<div class="flex justify-between text-[10px] text-slate-300 mt-1.5 font-mono">
+<span>Easy: <b id="lblEasyPct">35%</b></span>
+<span>Medium: <b id="lblMedPct">45%</b></span>
+<span>Hard: <b id="lblHardPct">20%</b></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="route-view hidden space-y-4 animate__animated animate__fadeIn animate__faster" id="view-builder">
+<div class="tkinter-panel p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3 no-print bg-white sticky top-16 z-20 shadow-md">
+<div class="flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-sm">
+<i class="fa-solid fa-sliders"></i>
+</span>
+<div>
+<h2 class="text-sm sm:text-base font-bold text-slate-900 leading-tight" id="studioActivePaperTitle">Live Examination Paper Studio</h2>
+<p class="text-[11px] text-slate-500">Real-time A4 WYSIWYG Preview • Total Marks: <strong class="text-blue-600" id="studioTotalMarksBadge">0</strong> (<span id="studioTotalQBadge">0</span> Questions)</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<label class="touch-target inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-xs font-semibold text-slate-700 cursor-pointer select-none">
+<input class="w-4 h-4 accent-blue-600 rounded" id="toggleAnswerKeyChk" onchange="AppBuilder.renderLivePaper()" type="checkbox"/>
+<span>Answer Key &amp; Rubrics</span>
+</label>
+<button class="touch-target btn-interactive px-3 py-2 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold flex items-center gap-1.5" onclick="AppBuilder.shuffleCurrentPaperQuestions()" title="Shuffle Questions &amp; Toggle Set A/B" type="button">
+<i class="fa-solid fa-shuffle text-purple-600"></i>
+<span class="hidden sm:inline">Shuffle Set</span>
+</button>
+<button class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm" id="btnSavePaperStudio" onclick="AppBuilder.saveCurrentPaperToDB()" type="button">
+<i class="fa-solid fa-floppy-disk"></i>
+<span>Save Paper</span>
+</button>
+<button class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm" id="btnExportPDF" onclick="AppBuilder.exportToPDF()" type="button">
+<i class="fa-solid fa-file-pdf"></i>
+<span>PDF</span>
+</button>
+<button class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm" id="btnExportWord" onclick="AppBuilder.exportToWordDoc()" type="button">
+<i class="fa-solid fa-file-word"></i>
+<span>Word (.doc)</span>
+</button>
+<button class="touch-target btn-interactive px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm" onclick="AppBuilder.triggerDirectPrint()" type="button">
+<i class="fa-solid fa-print"></i>
+<span>Print</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+<div class="xl:col-span-5 space-y-4 no-print" id="builderControlsCol">
+<div class="tkinter-panel overflow-hidden">
+<div class="bg-slate-100 px-4 py-3 border-b border-slate-200 flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-2">
+<i class="fa-solid fa-heading text-blue-600"></i> 1. Exam Header &amp; Metadata
                                 </span>
-                                <span class="text-[11px] text-slate-500">Auto-updates sheet</span>
-                            </div>
-                            <form id="paperMetaForm" class="p-4 space-y-3" onsubmit="event.preventDefault(); AppBuilder.saveCurrentPaperToDB();">
-                                <input type="hidden" id="paperIdInput" value="">
-                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                    <div class="sm:col-span-2">
-                                        <label for="paperInstitutionInput" class="block text-xs font-semibold text-slate-700 mb-1">School / College / University Name</label>
-                                        <input type="text" id="paperInstitutionInput" oninput="AppBuilder.syncMetaFromInputs()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Oxford Grammar & Science College, Islamabad">
-                                    </div>
-                                    <div class="sm:col-span-2">
-                                        <label for="paperTitleInput" class="block text-xs font-semibold text-slate-700 mb-1">Examination Title / Term</label>
-                                        <input type="text" id="paperTitleInput" oninput="AppBuilder.syncMetaFromInputs()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Mid-Term Examination (Fall Semester 2026)">
-                                    </div>
-                                    <div>
-                                        <label for="paperSubjectSelect" class="block text-xs font-semibold text-slate-700 mb-1">Academic Subject</label>
-                                        <select id="paperSubjectSelect" onchange="AppBuilder.syncMetaFromInputs()" class="w-full touch-target">
-                                            <option value="Physics">Physics (PHY-301)</option>
-                                            <option value="Computer Science">Computer Science (CS-204)</option>
-                                            <option value="Chemistry">Chemistry (CHM-102)</option>
-                                            <option value="Mathematics">Mathematics (MTH-401)</option>
-                                            <option value="Biology">Biology (BIO-201)</option>
-                                            <option value="English Literature">English Literature (ENG-101)</option>
-                                            <option value="Pakistan Studies">Pakistan Studies (PAK-105)</option>
-                                        </select>
-                                    </div>
-                                    <div>
-                                        <label for="paperClassSelect" class="block text-xs font-semibold text-slate-700 mb-1">Class / Grade / Semester</label>
-                                        <select id="paperClassSelect" onchange="AppBuilder.syncMetaFromInputs()" class="w-full touch-target">
-                                            <option value="Grade 10 (Matric Part-II)">Grade 10 (Matric Part-II)</option>
-                                            <option value="Grade 11 (F.Sc Pre-Engg / ICS)">Grade 11 (F.Sc / ICS Part-I)</option>
-                                            <option value="Grade 12 (Intermediate Part-II)">Grade 12 (Intermediate Part-II)</option>
-                                            <option value="Grade 9 (Secondary Part-I)">Grade 9 (Secondary Part-I)</option>
-                                            <option value="BS Semester-IV (Undergraduate)">BS Semester-IV (Undergraduate)</option>
-                                            <option value="O-Level / IGCSE Senior">O-Level / IGCSE Senior</option>
-                                        </select>
-                                    </div>
-                                    <div>
-                                        <label for="paperTimeInput" class="block text-xs font-semibold text-slate-700 mb-1">Time Allowed</label>
-                                        <input type="text" id="paperTimeInput" oninput="AppBuilder.syncMetaFromInputs()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="2 Hours 30 Minutes">
-                                    </div>
-                                    <div>
-                                        <label for="paperCodeInput" class="block text-xs font-semibold text-slate-700 mb-1">Paper Code & Set Version</label>
-                                        <input type="text" id="paperCodeInput" oninput="AppBuilder.syncMetaFromInputs()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="PHY-2026-SET-A">
-                                    </div>
-                                </div>
-
-                                <details class="border border-slate-200 rounded-lg bg-slate-50/70 pt-2 px-3 pb-3">
-                                    <summary class="text-xs font-bold text-slate-700 cursor-pointer select-none py-1 flex items-center justify-between">
-                                        <span><i class="fa-solid fa-sliders mr-1.5 text-blue-600"></i> Advanced Layout, Typography & Watermark Options</span>
-                                        <i class="fa-solid fa-chevron-down text-[10px]"></i>
-                                    </summary>
-                                    <div class="pt-3 mt-2 border-t border-slate-200 space-y-3">
-                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                            <div>
-                                                <label for="paperDateInput" class="block text-xs font-semibold text-slate-700 mb-1">Exam Date</label>
-                                                <input type="date" id="paperDateInput" onchange="AppBuilder.syncMetaFromInputs()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white">
-                                            </div>
-                                            <div>
-                                                <label for="paperColumnsSelect" class="block text-xs font-semibold text-slate-700 mb-1">Page Column Format</label>
-                                                <select id="paperColumnsSelect" onchange="AppBuilder.syncMetaFromInputs()" class="w-full touch-target">
-                                                    <option value="1">Single Column (Standard Board)</option>
-                                                    <option value="2">Two Columns (Compact Test / Newspaper)</option>
-                                                </select>
-                                            </div>
-                                            <div>
-                                                <label for="paperFontSelect" class="block text-xs font-semibold text-slate-700 mb-1">Paper Typography</label>
-                                                <select id="paperFontSelect" onchange="AppBuilder.syncMetaFromInputs()" class="w-full touch-target">
-                                                    <option value="'Merriweather', Georgia, serif">Merriweather Serif (Classic Exam)</option>
-                                                    <option value="'Inter', Arial, sans-serif">Inter Sans (Modern Clean)</option>
-                                                    <option value="'Roboto', sans-serif">Roboto (Technical & STEM)</option>
-                                                    <option value="'Times New Roman', Times, serif">Times New Roman (Traditional)</option>
-                                                </select>
-                                            </div>
-                                            <div>
-                                                <label for="paperWatermarkInput" class="block text-xs font-semibold text-slate-700 mb-1">Diagonal Watermark Text</label>
-                                                <input type="text" id="paperWatermarkInput" oninput="AppBuilder.syncMetaFromInputs()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" placeholder="CONFIDENTIAL / OXFORD COLLEGE">
-                                            </div>
-                                        </div>
-
-                                        <div>
-                                            <label for="paperInstructionsInput" class="block text-xs font-semibold text-slate-700 mb-1">Candidate Instructions (One per line)</label>
-                                            <textarea id="paperInstructionsInput" rows="3" oninput="AppBuilder.syncMetaFromInputs()" class="w-full p-2.5 text-xs border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Attempt all questions in Section-A."></textarea>
-                                        </div>
-
-                                        <div class="flex flex-wrap gap-4 pt-1">
-                                            <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
-                                                <input type="checkbox" id="paperShowStudentBoxChk" checked onchange="AppBuilder.syncMetaFromInputs()" class="w-4 h-4 accent-blue-600">
-                                                <span>Candidate Roll No. Grid</span>
-                                            </label>
-                                            <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
-                                                <input type="checkbox" id="paperShowOMRChk" onchange="AppBuilder.syncMetaFromInputs()" class="w-4 h-4 accent-blue-600">
-                                                <span>OMR Bubble Grid for MCQs</span>
-                                            </label>
-                                            <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
-                                                <input type="checkbox" id="paperDoubleBorderChk" checked onchange="AppBuilder.syncMetaFromInputs()" class="w-4 h-4 accent-blue-600">
-                                                <span>Official Double Page Border</span>
-                                            </label>
-                                            <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
-                                                <input type="checkbox" id="paperAnswerLinesChk" onchange="AppBuilder.syncMetaFromInputs()" class="w-4 h-4 accent-blue-600">
-                                                <span>Print Dotted Answer Lines (Worksheet Mode)</span>
-                                            </label>
-                                        </div>
-                                    </div>
-                                </details>
-                            </form>
-                        </div>
-
-                        <div class="tkinter-panel overflow-hidden">
-                            <div class="bg-slate-100 px-4 py-3 border-b border-slate-200 flex items-center justify-between">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-2">
-                                    <i class="fa-solid fa-list-check text-blue-600"></i> 2. Paper Questions (<span id="builderSelectedCount">0</span>)
+<span class="text-[11px] text-slate-500">Auto-updates sheet</span>
+</div>
+<form class="p-4 space-y-3" id="paperMetaForm" onsubmit="event.preventDefault(); AppBuilder.saveCurrentPaperToDB();">
+<input id="paperIdInput" type="hidden" value=""/>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="sm:col-span-2">
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperInstitutionInput">School / College / University Name</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="paperInstitutionInput" oninput="AppBuilder.syncMetaFromInputs()" placeholder="Oxford Grammar &amp; Science College, Islamabad" type="text"/>
+</div>
+<div class="sm:col-span-2">
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperTitleInput">Examination Title / Term</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="paperTitleInput" oninput="AppBuilder.syncMetaFromInputs()" placeholder="Mid-Term Examination (Fall Semester 2026)" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperSubjectSelect">Academic Subject</label>
+<select class="w-full touch-target" id="paperSubjectSelect" onchange="AppBuilder.syncMetaFromInputs()">
+<option value="Physics">Physics (PHY-301)</option>
+<option value="Computer Science">Computer Science (CS-204)</option>
+<option value="Chemistry">Chemistry (CHM-102)</option>
+<option value="Mathematics">Mathematics (MTH-401)</option>
+<option value="Biology">Biology (BIO-201)</option>
+<option value="English Literature">English Literature (ENG-101)</option>
+<option value="Pakistan Studies">Pakistan Studies (PAK-105)</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperClassSelect">Class / Grade / Semester</label>
+<select class="w-full touch-target" id="paperClassSelect" onchange="AppBuilder.syncMetaFromInputs()">
+<option value="Grade 10 (Matric Part-II)">Grade 10 (Matric Part-II)</option>
+<option value="Grade 11 (F.Sc Pre-Engg / ICS)">Grade 11 (F.Sc / ICS Part-I)</option>
+<option value="Grade 12 (Intermediate Part-II)">Grade 12 (Intermediate Part-II)</option>
+<option value="Grade 9 (Secondary Part-I)">Grade 9 (Secondary Part-I)</option>
+<option value="BS Semester-IV (Undergraduate)">BS Semester-IV (Undergraduate)</option>
+<option value="O-Level / IGCSE Senior">O-Level / IGCSE Senior</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperTimeInput">Time Allowed</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="paperTimeInput" oninput="AppBuilder.syncMetaFromInputs()" placeholder="2 Hours 30 Minutes" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperCodeInput">Paper Code &amp; Set Version</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="paperCodeInput" oninput="AppBuilder.syncMetaFromInputs()" placeholder="PHY-2026-SET-A" type="text"/>
+</div>
+</div>
+<details class="border border-slate-200 rounded-lg bg-slate-50/70 pt-2 px-3 pb-3">
+<summary class="text-xs font-bold text-slate-700 cursor-pointer select-none py-1 flex items-center justify-between">
+<span><i class="fa-solid fa-sliders mr-1.5 text-blue-600"></i> Advanced Layout, Typography &amp; Watermark Options</span>
+<i class="fa-solid fa-chevron-down text-[10px]"></i>
+</summary>
+<div class="pt-3 mt-2 border-t border-slate-200 space-y-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperDateInput">Exam Date</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" id="paperDateInput" onchange="AppBuilder.syncMetaFromInputs()" type="date"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperColumnsSelect">Page Column Format</label>
+<select class="w-full touch-target" id="paperColumnsSelect" onchange="AppBuilder.syncMetaFromInputs()">
+<option value="1">Single Column (Standard Board)</option>
+<option value="2">Two Columns (Compact Test / Newspaper)</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperFontSelect">Paper Typography</label>
+<select class="w-full touch-target" id="paperFontSelect" onchange="AppBuilder.syncMetaFromInputs()">
+<option value="'Merriweather', Georgia, serif">Merriweather Serif (Classic Exam)</option>
+<option value="'Inter', Arial, sans-serif">Inter Sans (Modern Clean)</option>
+<option value="'Roboto', sans-serif">Roboto (Technical &amp; STEM)</option>
+<option value="'Times New Roman', Times, serif">Times New Roman (Traditional)</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperWatermarkInput">Diagonal Watermark Text</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" id="paperWatermarkInput" oninput="AppBuilder.syncMetaFromInputs()" placeholder="CONFIDENTIAL / OXFORD COLLEGE" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="paperInstructionsInput">Candidate Instructions (One per line)</label>
+<textarea class="w-full p-2.5 text-xs border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-blue-600" id="paperInstructionsInput" oninput="AppBuilder.syncMetaFromInputs()" placeholder="Attempt all questions in Section-A." rows="3"></textarea>
+</div>
+<div class="flex flex-wrap gap-4 pt-1">
+<label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+<input checked="" class="w-4 h-4 accent-blue-600" id="paperShowStudentBoxChk" onchange="AppBuilder.syncMetaFromInputs()" type="checkbox"/>
+<span>Candidate Roll No. Grid</span>
+</label>
+<label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+<input class="w-4 h-4 accent-blue-600" id="paperShowOMRChk" onchange="AppBuilder.syncMetaFromInputs()" type="checkbox"/>
+<span>OMR Bubble Grid for MCQs</span>
+</label>
+<label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+<input checked="" class="w-4 h-4 accent-blue-600" id="paperDoubleBorderChk" onchange="AppBuilder.syncMetaFromInputs()" type="checkbox"/>
+<span>Official Double Page Border</span>
+</label>
+<label class="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+<input class="w-4 h-4 accent-blue-600" id="paperAnswerLinesChk" onchange="AppBuilder.syncMetaFromInputs()" type="checkbox"/>
+<span>Print Dotted Answer Lines (Worksheet Mode)</span>
+</label>
+</div>
+</div>
+</details>
+</form>
+</div>
+<div class="tkinter-panel overflow-hidden">
+<div class="bg-slate-100 px-4 py-3 border-b border-slate-200 flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-2">
+<i class="fa-solid fa-list-check text-blue-600"></i> 2. Paper Questions (<span id="builderSelectedCount">0</span>)
                                 </span>
-                                <div class="flex items-center gap-1.5">
-                                    <button type="button" onclick="AppQuestionBank.openQuestionModal(null, true)" class="px-2.5 py-1 bg-blue-600 hover:bg-blue-700 text-white rounded text-xs font-semibold flex items-center gap-1">
-                                        <i class="fa-solid fa-plus"></i> Create & Attach
+<div class="flex items-center gap-1.5">
+<button class="px-2.5 py-1 bg-blue-600 hover:bg-blue-700 text-white rounded text-xs font-semibold flex items-center gap-1" onclick="AppQuestionBank.openQuestionModal(null, true)" type="button">
+<i class="fa-solid fa-plus"></i> Create &amp; Attach
                                     </button>
-                                    <button type="button" onclick="AppBuilder.clearAllPaperQuestions()" class="px-2.5 py-1 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 rounded text-xs font-semibold">
+<button class="px-2.5 py-1 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 rounded text-xs font-semibold" onclick="AppBuilder.clearAllPaperQuestions()" type="button">
                                         Clear All
                                     </button>
-                                </div>
-                            </div>
-
-                            <div class="p-3 bg-slate-50 border-b border-slate-200">
-                                <label for="quickAddQuestionSelect" class="block text-[11px] font-bold uppercase text-slate-600 mb-1">Quick Pick from Question Bank</label>
-                                <div class="flex gap-2">
-                                    <div class="flex-1">
-                                        <select id="quickAddQuestionSelect" class="w-full touch-target"></select>
-                                    </div>
-                                    <button type="button" onclick="AppBuilder.addSelectedBankQuestion()" class="touch-target btn-interactive px-3.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg shrink-0 flex items-center gap-1">
-                                        <i class="fa-solid fa-plus"></i> Add
+</div>
+</div>
+<div class="p-3 bg-slate-50 border-b border-slate-200">
+<label class="block text-[11px] font-bold uppercase text-slate-600 mb-1" for="quickAddQuestionSelect">Quick Pick from Question Bank</label>
+<div class="flex gap-2">
+<div class="flex-1">
+<select class="w-full touch-target" id="quickAddQuestionSelect"></select>
+</div>
+<button class="touch-target btn-interactive px-3.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg shrink-0 flex items-center gap-1" onclick="AppBuilder.addSelectedBankQuestion()" type="button">
+<i class="fa-solid fa-plus"></i> Add
                                     </button>
-                                </div>
-                            </div>
-
-                            <div id="builderQuestionListContainer" class="p-3 space-y-2 max-h-[420px] overflow-y-auto divide-y divide-slate-100"></div>
-                        </div>
-
-                    </div>
-
-                    <div id="paperPreviewCol" class="xl:col-span-7 overflow-x-auto pb-6">
-                        <div id="liveExamPaperSheet" class="exam-paper-sheet double-border"></div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="view-questions" class="route-view hidden space-y-5 animate__animated animate__fadeIn animate__faster">
-                <div class="tkinter-panel p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div>
-                        <h1 class="text-lg sm:text-xl font-bold text-slate-900">Academic Question Bank Repository</h1>
-                        <p class="text-xs text-slate-500">Manage MCQs, Short Answer, Descriptive Long Questions, True/False, and Fill-in-the-Blanks with diagram support.</p>
-                    </div>
-                    <div class="flex flex-wrap items-center gap-2.5">
-                        <button type="button" onclick="AppQuestionBank.openQuestionModal()" class="touch-target btn-interactive px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm">
-                            <i class="fa-solid fa-plus"></i> Add Question to Bank
+</div>
+</div>
+<div class="p-3 space-y-2 max-h-[420px] overflow-y-auto divide-y divide-slate-100" id="builderQuestionListContainer"></div>
+</div>
+</div>
+<div class="xl:col-span-7 overflow-x-auto pb-6" id="paperPreviewCol">
+<div class="exam-paper-sheet double-border" id="liveExamPaperSheet"></div>
+</div>
+</div>
+</section>
+<section class="route-view hidden space-y-5 animate__animated animate__fadeIn animate__faster" id="view-questions">
+<div class="tkinter-panel p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h1 class="text-lg sm:text-xl font-bold text-slate-900">Academic Question Bank Repository</h1>
+<p class="text-xs text-slate-500">Manage MCQs, Short Answer, Descriptive Long Questions, True/False, and Fill-in-the-Blanks with diagram support.</p>
+</div>
+<div class="flex flex-wrap items-center gap-2.5">
+<button class="touch-target btn-interactive px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm" onclick="AppQuestionBank.openQuestionModal()" type="button">
+<i class="fa-solid fa-plus"></i> Add Question to Bank
                         </button>
-                    </div>
-                </div>
-
-                <div class="tkinter-panel p-4 sm:p-5">
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4 pb-4 border-b border-slate-200">
-                        <div>
-                            <label for="filterBankSubject" class="block text-xs font-semibold text-slate-700 mb-1">Filter by Subject</label>
-                            <select id="filterBankSubject" onchange="AppQuestionBank.applyTableFilters()" class="w-full touch-target">
-                                <option value="">All Academic Subjects</option>
-                                <option value="Physics">Physics</option>
-                                <option value="Computer Science">Computer Science</option>
-                                <option value="Chemistry">Chemistry</option>
-                                <option value="Mathematics">Mathematics</option>
-                                <option value="Biology">Biology</option>
-                                <option value="English Literature">English Literature</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="filterBankType" class="block text-xs font-semibold text-slate-700 mb-1">Filter by Question Type</label>
-                            <select id="filterBankType" onchange="AppQuestionBank.applyTableFilters()" class="w-full touch-target">
-                                <option value="">All Formats (MCQ, Short, Long)</option>
-                                <option value="MCQ">Multiple Choice (MCQ)</option>
-                                <option value="Short">Short Answer Question</option>
-                                <option value="Long">Long / Essay Descriptive</option>
-                                <option value="TrueFalse">True / False Statement</option>
-                                <option value="FillBlank">Fill in the Blanks</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="filterBankDifficulty" class="block text-xs font-semibold text-slate-700 mb-1">Filter by Difficulty Level</label>
-                            <select id="filterBankDifficulty" onchange="AppQuestionBank.applyTableFilters()" class="w-full touch-target">
-                                <option value="">All Difficulty Tiers</option>
-                                <option value="Easy">Easy (Recall / Knowledge)</option>
-                                <option value="Medium">Medium (Conceptual / Application)</option>
-                                <option value="Hard">Hard (Analytical / HOTS)</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="overflow-x-auto">
-                        <table id="questionBankTable" class="w-full text-left border-collapse display responsive nowrap" style="width:100%">
-                            <thead>
-                                <tr>
-                                    <th>ID</th>
-                                    <th>Question Statement & Topic</th>
-                                    <th>Subject & Grade</th>
-                                    <th>Format</th>
-                                    <th>Difficulty</th>
-                                    <th>Marks</th>
-                                    <th>Actions</th>
-                                </tr>
-                            </thead>
-                            <tbody id="questionBankTbody"></tbody>
-                        </table>
-                    </div>
-                </div>
-            </section>
-
-            <section id="view-papers" class="route-view hidden space-y-5 animate__animated animate__fadeIn animate__faster">
-                <div class="tkinter-panel p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div>
-                        <h1 class="text-lg sm:text-xl font-bold text-slate-900">Saved Examination Papers Archive</h1>
-                        <p class="text-xs text-slate-500">Load, duplicate, print, or export complete institutional examination papers.</p>
-                    </div>
-                    <div class="flex flex-wrap items-center gap-2">
-                        <button type="button" onclick="AppBuilder.openAutoGeneratorModal()" class="touch-target btn-interactive px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i> Smart Auto-Generate
+</div>
+</div>
+<div class="tkinter-panel p-4 sm:p-5">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4 pb-4 border-b border-slate-200">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="filterBankSubject">Filter by Subject</label>
+<select class="w-full touch-target" id="filterBankSubject" onchange="AppQuestionBank.applyTableFilters()">
+<option value="">All Academic Subjects</option>
+<option value="Physics">Physics</option>
+<option value="Computer Science">Computer Science</option>
+<option value="Chemistry">Chemistry</option>
+<option value="Mathematics">Mathematics</option>
+<option value="Biology">Biology</option>
+<option value="English Literature">English Literature</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="filterBankType">Filter by Question Type</label>
+<select class="w-full touch-target" id="filterBankType" onchange="AppQuestionBank.applyTableFilters()">
+<option value="">All Formats (MCQ, Short, Long)</option>
+<option value="MCQ">Multiple Choice (MCQ)</option>
+<option value="Short">Short Answer Question</option>
+<option value="Long">Long / Essay Descriptive</option>
+<option value="TrueFalse">True / False Statement</option>
+<option value="FillBlank">Fill in the Blanks</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="filterBankDifficulty">Filter by Difficulty Level</label>
+<select class="w-full touch-target" id="filterBankDifficulty" onchange="AppQuestionBank.applyTableFilters()">
+<option value="">All Difficulty Tiers</option>
+<option value="Easy">Easy (Recall / Knowledge)</option>
+<option value="Medium">Medium (Conceptual / Application)</option>
+<option value="Hard">Hard (Analytical / HOTS)</option>
+</select>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse display responsive nowrap" id="questionBankTable" style="width:100%">
+<thead>
+<tr>
+<th>ID</th>
+<th>Question Statement &amp; Topic</th>
+<th>Subject &amp; Grade</th>
+<th>Format</th>
+<th>Difficulty</th>
+<th>Marks</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="questionBankTbody"></tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="route-view hidden space-y-5 animate__animated animate__fadeIn animate__faster" id="view-papers">
+<div class="tkinter-panel p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h1 class="text-lg sm:text-xl font-bold text-slate-900">Saved Examination Papers Archive</h1>
+<p class="text-xs text-slate-500">Load, duplicate, print, or export complete institutional examination papers.</p>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<button class="touch-target btn-interactive px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm" onclick="AppBuilder.openAutoGeneratorModal()" type="button">
+<i class="fa-solid fa-wand-magic-sparkles"></i> Smart Auto-Generate
                         </button>
-                        <button type="button" onclick="AppBuilder.createNewBlankPaper()" class="touch-target btn-interactive px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm">
-                            <i class="fa-solid fa-plus"></i> Create Blank Paper
+<button class="touch-target btn-interactive px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg flex items-center gap-2 shadow-sm" onclick="AppBuilder.createNewBlankPaper()" type="button">
+<i class="fa-solid fa-plus"></i> Create Blank Paper
                         </button>
-                    </div>
-                </div>
-
-                <div class="tkinter-panel p-4 sm:p-5">
-                    <div class="overflow-x-auto">
-                        <table id="savedPapersTable" class="w-full text-left border-collapse display responsive nowrap" style="width:100%">
-                            <thead>
-                                <tr>
-                                    <th>Paper Code</th>
-                                    <th>Examination Title</th>
-                                    <th>Institution & Class</th>
-                                    <th>Subject</th>
-                                    <th>Questions & Marks</th>
-                                    <th>Exam Date</th>
-                                    <th>Actions</th>
-                                </tr>
-                            </thead>
-                            <tbody id="savedPapersTbody"></tbody>
-                        </table>
-                    </div>
-                </div>
-            </section>
-
-            <section id="view-settings" class="route-view hidden space-y-6 animate__animated animate__fadeIn animate__faster">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                    
-                    <div class="tkinter-panel p-5 space-y-4">
-                        <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                            <div>
-                                <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
-                                    <i class="fa-solid fa-palette text-blue-600"></i> Dynamic User Theme Engine
+</div>
+</div>
+<div class="tkinter-panel p-4 sm:p-5">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse display responsive nowrap" id="savedPapersTable" style="width:100%">
+<thead>
+<tr>
+<th>Paper Code</th>
+<th>Examination Title</th>
+<th>Institution &amp; Class</th>
+<th>Subject</th>
+<th>Questions &amp; Marks</th>
+<th>Exam Date</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="savedPapersTbody"></tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="route-view hidden space-y-6 animate__animated animate__fadeIn animate__faster" id="view-settings">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="tkinter-panel p-5 space-y-4">
+<div class="border-b border-slate-200 pb-3 flex items-center justify-between">
+<div>
+<h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+<i class="fa-solid fa-palette text-blue-600"></i> Dynamic User Theme Engine
                                 </h2>
-                                <p class="text-xs text-slate-500">Linked to your user profile & injected via CSS root variables.</p>
-                            </div>
-                            <button type="button" onclick="AppTheme.resetDefaultTheme()" class="touch-target px-3 py-1.5 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg">
+<p class="text-xs text-slate-500">Linked to your user profile &amp; injected via CSS root variables.</p>
+</div>
+<button class="touch-target px-3 py-1.5 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg" onclick="AppTheme.resetDefaultTheme()" type="button">
                                 Reset Defaults
                             </button>
-                        </div>
-
-                        <form id="themeSettingsForm" class="space-y-4" onsubmit="event.preventDefault(); AppTheme.saveThemePreferences();">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="themeFontFamily" class="block text-xs font-semibold text-slate-700 mb-1">Workspace Font Family</label>
-                                    <select id="themeFontFamily" class="w-full touch-target">
-                                        <option value="'Inter', sans-serif">Inter UI (Default Modern)</option>
-                                        <option value="'Roboto', sans-serif">Roboto Technical</option>
-                                        <option value="'Merriweather', serif">Merriweather Academic Serif</option>
-                                        <option value="'JetBrains Mono', monospace">JetBrains Mono (Developer)</option>
-                                    </select>
-                                </div>
-                                <div>
-                                    <label for="themeFontSize" class="block text-xs font-semibold text-slate-700 mb-1">Base UI Font Scale</label>
-                                    <select id="themeFontSize" class="w-full touch-target">
-                                        <option value="13px">Compact (13px)</option>
-                                        <option value="14px">Standard Desktop (14px)</option>
-                                        <option value="15px">Comfortable (15px)</option>
-                                        <option value="16px">High Accessibility (16px)</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeHeaderBg" class="block text-[11px] font-bold text-slate-700 mb-1">Header BG</label>
-                                    <input type="color" id="themeHeaderBg" value="#0f172a" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeHeaderText" class="block text-[11px] font-bold text-slate-700 mb-1">Header Text</label>
-                                    <input type="color" id="themeHeaderText" value="#f8fafc" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeSidebarBg" class="block text-[11px] font-bold text-slate-700 mb-1">Sidebar BG</label>
-                                    <input type="color" id="themeSidebarBg" value="#1e293b" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeSidebarText" class="block text-[11px] font-bold text-slate-700 mb-1">Sidebar Text</label>
-                                    <input type="color" id="themeSidebarText" value="#e2e8f0" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeMainBg" class="block text-[11px] font-bold text-slate-700 mb-1">Main Area BG</label>
-                                    <input type="color" id="themeMainBg" value="#f1f5f9" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeMainText" class="block text-[11px] font-bold text-slate-700 mb-1">Main Text</label>
-                                    <input type="color" id="themeMainText" value="#0f172a" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeFooterBg" class="block text-[11px] font-bold text-slate-700 mb-1">Footer BG</label>
-                                    <input type="color" id="themeFooterBg" value="#ffffff" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                                <div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
-                                    <label for="themeFooterText" class="block text-[11px] font-bold text-slate-700 mb-1">Footer Text</label>
-                                    <input type="color" id="themeFooterText" value="#475569" class="w-full h-9 rounded cursor-pointer border border-slate-300">
-                                </div>
-                            </div>
-
-                            <button type="submit" class="w-full touch-target btn-interactive bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-check-circle"></i> Apply & Persist User Theme
+</div>
+<form class="space-y-4" id="themeSettingsForm" onsubmit="event.preventDefault(); AppTheme.saveThemePreferences();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="themeFontFamily">Workspace Font Family</label>
+<select class="w-full touch-target" id="themeFontFamily">
+<option value="'Inter', sans-serif">Inter UI (Default Modern)</option>
+<option value="'Roboto', sans-serif">Roboto Technical</option>
+<option value="'Merriweather', serif">Merriweather Academic Serif</option>
+<option value="'JetBrains Mono', monospace">JetBrains Mono (Developer)</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="themeFontSize">Base UI Font Scale</label>
+<select class="w-full touch-target" id="themeFontSize">
+<option value="13px">Compact (13px)</option>
+<option value="14px">Standard Desktop (14px)</option>
+<option value="15px">Comfortable (15px)</option>
+<option value="16px">High Accessibility (16px)</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeHeaderBg">Header BG</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeHeaderBg" type="color" value="#0f172a"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeHeaderText">Header Text</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeHeaderText" type="color" value="#f8fafc"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeSidebarBg">Sidebar BG</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeSidebarBg" type="color" value="#1e293b"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeSidebarText">Sidebar Text</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeSidebarText" type="color" value="#e2e8f0"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeMainBg">Main Area BG</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeMainBg" type="color" value="#f1f5f9"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeMainText">Main Text</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeMainText" type="color" value="#0f172a"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeFooterBg">Footer BG</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeFooterBg" type="color" value="#ffffff"/>
+</div>
+<div class="p-2.5 border border-slate-200 rounded-lg bg-slate-50">
+<label class="block text-[11px] font-bold text-slate-700 mb-1" for="themeFooterText">Footer Text</label>
+<input class="w-full h-9 rounded cursor-pointer border border-slate-300" id="themeFooterText" type="color" value="#475569"/>
+</div>
+</div>
+<button class="w-full touch-target btn-interactive bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2" type="submit">
+<i class="fa-solid fa-check-circle"></i> Apply &amp; Persist User Theme
                             </button>
-                        </form>
-                    </div>
-
-                    <div class="space-y-6">
-                        <div class="tkinter-panel p-5 space-y-4">
-                            <div class="border-b border-slate-200 pb-3">
-                                <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
-                                    <i class="fa-solid fa-building-shield text-emerald-600"></i> Institution Crest / Logo Upload (<100KB Auto-Compressor)
+</form>
+</div>
+<div class="space-y-6">
+<div class="tkinter-panel p-5 space-y-4">
+<div class="border-b border-slate-200 pb-3">
+<h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+<i class="fa-solid fa-building-shield text-emerald-600"></i> Institution Crest / Logo Upload (&lt;100KB Auto-Compressor)
                                 </h2>
-                                <p class="text-xs text-slate-500">Appears at the top of every generated exam paper. Strictly validated & compressed under 100KB.</p>
-                            </div>
-                            <div class="flex flex-col sm:flex-row items-center gap-4">
-                                <div class="w-20 h-20 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 flex items-center justify-center overflow-hidden shrink-0" id="instLogoPreviewBox">
-                                    <i class="fa-solid fa-school text-2xl text-slate-400"></i>
-                                </div>
-                                <div class="flex-1 space-y-2 w-full">
-                                    <input type="file" id="instLogoFileInput" accept="image/jpeg,image/png,image/webp,image/gif" onchange="AppImageProcessor.handleLogoUpload(event)" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100">
-                                    <div class="flex items-center justify-between text-[11px] text-slate-500">
-                                        <span id="logoUploadStats">Allowed: JPG, PNG, WEBP, GIF (Max 100KB enforced)</span>
-                                        <button type="button" onclick="AppImageProcessor.removeLogo()" class="text-rose-600 hover:underline font-semibold">Remove Logo</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="tkinter-panel p-5 space-y-4">
-                            <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                                <div>
-                                    <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
-                                        <i class="fa-solid fa-vault text-purple-600"></i> Encrypted Backup & Restore Vault
+<p class="text-xs text-slate-500">Appears at the top of every generated exam paper. Strictly validated &amp; compressed under 100KB.</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<div class="w-20 h-20 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 flex items-center justify-center overflow-hidden shrink-0" id="instLogoPreviewBox">
+<i class="fa-solid fa-school text-2xl text-slate-400"></i>
+</div>
+<div class="flex-1 space-y-2 w-full">
+<input accept="image/jpeg,image/png,image/webp,image/gif" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100" id="instLogoFileInput" onchange="AppImageProcessor.handleLogoUpload(event)" type="file"/>
+<div class="flex items-center justify-between text-[11px] text-slate-500">
+<span id="logoUploadStats">Allowed: JPG, PNG, WEBP, GIF (Max 100KB enforced)</span>
+<button class="text-rose-600 hover:underline font-semibold" onclick="AppImageProcessor.removeLogo()" type="button">Remove Logo</button>
+</div>
+</div>
+</div>
+</div>
+<div class="tkinter-panel p-5 space-y-4">
+<div class="border-b border-slate-200 pb-3 flex items-center justify-between">
+<div>
+<h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+<i class="fa-solid fa-vault text-purple-600"></i> Encrypted Backup &amp; Restore Vault
                                     </h2>
-                                    <p class="text-xs text-slate-500">Tamper-proof HMAC + AES-GCM encrypted JSON repository with duplicate protection.</p>
-                                </div>
-                                <span class="px-2 py-1 text-[10px] font-mono bg-purple-100 text-purple-800 rounded font-bold">SHA-256 Verified</span>
-                            </div>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <div>
-                                    <label for="backupScheduleSelect" class="block text-xs font-semibold text-slate-700 mb-1">Auto-Backup Schedule</label>
-                                    <select id="backupScheduleSelect" onchange="AppBackup.updateScheduleConfig()" class="w-full touch-target">
-                                        <option value="daily">Daily Automated Snapshot</option>
-                                        <option value="weekly">Weekly Automated Snapshot</option>
-                                        <option value="custom">Custom Days Difference</option>
-                                    </select>
-                                </div>
-                                <div>
-                                    <label for="backupCustomDays" class="block text-xs font-semibold text-slate-700 mb-1">Custom Interval (Days)</label>
-                                    <input type="number" id="backupCustomDays" min="1" max="90" value="3" onchange="AppBackup.updateScheduleConfig()" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                                <div>
-                                    <label for="backupPassphraseInput" class="block text-xs font-semibold text-slate-700 mb-1">Encryption Secret Key</label>
-                                    <input type="password" id="backupPassphraseInput" value="EduForge@Vault2026" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" placeholder="Secret key for encryption">
-                                </div>
-                                <div class="flex items-end">
-                                    <button type="button" onclick="AppBackup.exportEncryptedBackup()" id="btnExportBackup" class="w-full touch-target btn-interactive bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2">
-                                        <i class="fa-solid fa-file-shield"></i> Export Encrypted .json
+<p class="text-xs text-slate-500">Tamper-proof HMAC + AES-GCM encrypted JSON repository with duplicate protection.</p>
+</div>
+<span class="px-2 py-1 text-[10px] font-mono bg-purple-100 text-purple-800 rounded font-bold">SHA-256 Verified</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="backupScheduleSelect">Auto-Backup Schedule</label>
+<select class="w-full touch-target" id="backupScheduleSelect" onchange="AppBackup.updateScheduleConfig()">
+<option value="daily">Daily Automated Snapshot</option>
+<option value="weekly">Weekly Automated Snapshot</option>
+<option value="custom">Custom Days Difference</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="backupCustomDays">Custom Interval (Days)</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="backupCustomDays" max="90" min="1" onchange="AppBackup.updateScheduleConfig()" type="number" value="3"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="backupPassphraseInput">Encryption Secret Key</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="backupPassphraseInput" placeholder="Secret key for encryption" type="password" value="EduForge@Vault2026"/>
+</div>
+<div class="flex items-end">
+<button class="w-full touch-target btn-interactive bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold py-2.5 px-4 rounded-lg shadow flex items-center justify-center gap-2" id="btnExportBackup" onclick="AppBackup.exportEncryptedBackup()" type="button">
+<i class="fa-solid fa-file-shield"></i> Export Encrypted .json
                                     </button>
-                                </div>
-                            </div>
-
-                            <div class="pt-3 border-t border-slate-200">
-                                <label for="restoreBackupFileInput" class="block text-xs font-semibold text-slate-700 mb-1.5">Restore & Merge from Encrypted Backup (.json)</label>
-                                <div class="flex flex-col sm:flex-row gap-2">
-                                    <input type="file" id="restoreBackupFileInput" accept=".json" class="flex-1 text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-slate-100 file:text-slate-800 hover:file:bg-slate-200">
-                                    <button type="button" onclick="AppBackup.importEncryptedBackup()" id="btnImportBackup" class="touch-target btn-interactive px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg shrink-0 flex items-center justify-center gap-1.5">
-                                        <i class="fa-solid fa-cloud-arrow-up"></i> Validate & Restore
+</div>
+</div>
+<div class="pt-3 border-t border-slate-200">
+<label class="block text-xs font-semibold text-slate-700 mb-1.5" for="restoreBackupFileInput">Restore &amp; Merge from Encrypted Backup (.json)</label>
+<div class="flex flex-col sm:flex-row gap-2">
+<input accept=".json" class="flex-1 text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-slate-100 file:text-slate-800 hover:file:bg-slate-200" id="restoreBackupFileInput" type="file"/>
+<button class="touch-target btn-interactive px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg shrink-0 flex items-center justify-center gap-1.5" id="btnImportBackup" onclick="AppBackup.importEncryptedBackup()" type="button">
+<i class="fa-solid fa-cloud-arrow-up"></i> Validate &amp; Restore
                                     </button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-        </main>
-    </div>
-
-    <div id="questionModal" class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4 overflow-y-auto no-print">
-        <div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-2xl w-full overflow-hidden animate__animated animate__zoomIn animate__faster my-8">
-            <div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
-                <h3 id="questionModalTitle" class="font-bold text-sm sm:text-base flex items-center gap-2">
-                    <i class="fa-solid fa-circle-question text-blue-400"></i> Create Academic Question
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<div class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4 overflow-y-auto no-print" id="questionModal">
+<div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-2xl w-full overflow-hidden animate__animated animate__zoomIn animate__faster my-8">
+<div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
+<h3 class="font-bold text-sm sm:text-base flex items-center gap-2" id="questionModalTitle">
+<i class="fa-solid fa-circle-question text-blue-400"></i> Create Academic Question
                 </h3>
-                <button type="button" onclick="AppQuestionBank.closeQuestionModal()" class="touch-target w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-
-            <form id="questionCrudForm" class="p-5 space-y-4 max-h-[82vh] overflow-y-auto" novalidate>
-                <input type="hidden" id="qFormId" value="">
-                <input type="hidden" id="qFormAttachToPaper" value="false">
-
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                    <div>
-                        <label for="qFormSubject" class="block text-xs font-semibold text-slate-700 mb-1">Subject *</label>
-                        <select id="qFormSubject" name="qFormSubject" class="w-full touch-target">
-                            <option value="Physics">Physics</option>
-                            <option value="Computer Science">Computer Science</option>
-                            <option value="Chemistry">Chemistry</option>
-                            <option value="Mathematics">Mathematics</option>
-                            <option value="Biology">Biology</option>
-                            <option value="English Literature">English Literature</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="qFormClass" class="block text-xs font-semibold text-slate-700 mb-1">Grade / Class *</label>
-                        <select id="qFormClass" name="qFormClass" class="w-full touch-target">
-                            <option value="Grade 10 (Matric Part-II)">Grade 10 (Matric Part-II)</option>
-                            <option value="Grade 11 (F.Sc Pre-Engg / ICS)">Grade 11 (F.Sc / ICS Part-I)</option>
-                            <option value="Grade 12 (Intermediate Part-II)">Grade 12 (Intermediate Part-II)</option>
-                            <option value="Grade 9 (Secondary Part-I)">Grade 9 (Secondary Part-I)</option>
-                            <option value="BS Semester-IV (Undergraduate)">BS Semester-IV (Undergraduate)</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="qFormTopic" class="block text-xs font-semibold text-slate-700 mb-1">Chapter / Topic *</label>
-                        <input type="text" id="qFormTopic" name="qFormTopic" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="e.g. Electromagnetism">
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                    <div>
-                        <label for="qFormType" class="block text-xs font-semibold text-slate-700 mb-1">Question Format *</label>
-                        <select id="qFormType" name="qFormType" onchange="AppQuestionBank.toggleMCQFields()" class="w-full touch-target">
-                            <option value="MCQ">Multiple Choice (MCQ)</option>
-                            <option value="Short">Short Answer Question</option>
-                            <option value="Long">Long / Essay Question</option>
-                            <option value="TrueFalse">True / False Statement</option>
-                            <option value="FillBlank">Fill in the Blanks</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="qFormDifficulty" class="block text-xs font-semibold text-slate-700 mb-1">Difficulty Tier *</label>
-                        <select id="qFormDifficulty" name="qFormDifficulty" class="w-full touch-target">
-                            <option value="Easy">Easy (Knowledge)</option>
-                            <option value="Medium">Medium (Application)</option>
-                            <option value="Hard">Hard (Analytical)</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="qFormMarks" class="block text-xs font-semibold text-slate-700 mb-1">Marks Allocation *</label>
-                        <input type="number" id="qFormMarks" name="qFormMarks" min="1" max="50" value="1" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
-                    </div>
-                </div>
-
-                <div>
-                    <div class="flex items-center justify-between mb-1">
-                        <label for="qFormText" class="block text-xs font-semibold text-slate-700">Question Statement / Stem *</label>
-                        <div class="flex gap-1 text-[11px] font-mono">
-                            <button type="button" onclick="AppQuestionBank.insertSymbol('√()')" class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border">√x</button>
-                            <button type="button" onclick="AppQuestionBank.insertSymbol('²')" class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border">x²</button>
-                            <button type="button" onclick="AppQuestionBank.insertSymbol('π')" class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border">π</button>
-                            <button type="button" onclick="AppQuestionBank.insertSymbol('Δ')" class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border">Δ</button>
-                            <button type="button" onclick="AppQuestionBank.insertSymbol('∫')" class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border">∫</button>
-                            <button type="button" onclick="AppQuestionBank.insertSymbol('Ω')" class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border">Ω</button>
-                        </div>
-                    </div>
-                    <textarea id="qFormText" name="qFormText" rows="3" class="w-full p-3 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Enter clear, unambiguous question text..."></textarea>
-                </div>
-
-                <div id="qFormMCQOptionsBlock" class="p-3.5 bg-slate-50 rounded-lg border border-slate-200 space-y-3">
-                    <div class="text-xs font-bold text-slate-700 uppercase tracking-wider">MCQ Choices (A, B, C, D)</div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <div>
-                            <label for="qOptA" class="block text-[11px] font-semibold text-slate-600 mb-1">Option (A) *</label>
-                            <input type="text" id="qOptA" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" placeholder="Choice A">
-                        </div>
-                        <div>
-                            <label for="qOptB" class="block text-[11px] font-semibold text-slate-600 mb-1">Option (B) *</label>
-                            <input type="text" id="qOptB" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" placeholder="Choice B">
-                        </div>
-                        <div>
-                            <label for="qOptC" class="block text-[11px] font-semibold text-slate-600 mb-1">Option (C) *</label>
-                            <input type="text" id="qOptC" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" placeholder="Choice C">
-                        </div>
-                        <div>
-                            <label for="qOptD" class="block text-[11px] font-semibold text-slate-600 mb-1">Option (D) *</label>
-                            <input type="text" id="qOptD" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" placeholder="Choice D">
-                        </div>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div>
-                        <label for="qFormAnswer" class="block text-xs font-semibold text-slate-700 mb-1">Correct Answer Key / Marking Rubric *</label>
-                        <input type="text" id="qFormAnswer" name="qFormAnswer" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Correct option or grading scheme">
-                    </div>
-                    <div>
-                        <label for="qFormImageInput" class="block text-xs font-semibold text-slate-700 mb-1">Attach Figure / Diagram (<100KB Auto-Resize)</label>
-                        <input type="file" id="qFormImageInput" accept="image/jpeg,image/png,image/webp,image/gif" onchange="AppImageProcessor.handleQuestionDiagramUpload(event)" class="w-full text-xs text-slate-600 file:mr-2 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-blue-700">
-                        <input type="hidden" id="qFormImageData" value="">
-                        <div id="qFormDiagramStatus" class="text-[10px] text-slate-500 mt-1">Optional figure for geometry/circuit questions.</div>
-                    </div>
-                </div>
-
-                <div class="pt-3 border-t border-slate-200 flex items-center justify-end gap-2.5">
-                    <button type="button" onclick="AppQuestionBank.closeQuestionModal()" class="touch-target px-4 py-2 rounded-lg border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100">
+<button class="touch-target w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center" onclick="AppQuestionBank.closeQuestionModal()" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<form class="p-5 space-y-4 max-h-[82vh] overflow-y-auto" id="questionCrudForm" novalidate="">
+<input id="qFormId" type="hidden" value=""/>
+<input id="qFormAttachToPaper" type="hidden" value="false"/>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormSubject">Subject *</label>
+<select class="w-full touch-target" id="qFormSubject" name="qFormSubject">
+<option value="Physics">Physics</option>
+<option value="Computer Science">Computer Science</option>
+<option value="Chemistry">Chemistry</option>
+<option value="Mathematics">Mathematics</option>
+<option value="Biology">Biology</option>
+<option value="English Literature">English Literature</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormClass">Grade / Class *</label>
+<select class="w-full touch-target" id="qFormClass" name="qFormClass">
+<option value="Grade 10 (Matric Part-II)">Grade 10 (Matric Part-II)</option>
+<option value="Grade 11 (F.Sc Pre-Engg / ICS)">Grade 11 (F.Sc / ICS Part-I)</option>
+<option value="Grade 12 (Intermediate Part-II)">Grade 12 (Intermediate Part-II)</option>
+<option value="Grade 9 (Secondary Part-I)">Grade 9 (Secondary Part-I)</option>
+<option value="BS Semester-IV (Undergraduate)">BS Semester-IV (Undergraduate)</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormTopic">Chapter / Topic *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="qFormTopic" name="qFormTopic" placeholder="e.g. Electromagnetism" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormType">Question Format *</label>
+<select class="w-full touch-target" id="qFormType" name="qFormType" onchange="AppQuestionBank.toggleMCQFields()">
+<option value="MCQ">Multiple Choice (MCQ)</option>
+<option value="Short">Short Answer Question</option>
+<option value="Long">Long / Essay Question</option>
+<option value="TrueFalse">True / False Statement</option>
+<option value="FillBlank">Fill in the Blanks</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormDifficulty">Difficulty Tier *</label>
+<select class="w-full touch-target" id="qFormDifficulty" name="qFormDifficulty">
+<option value="Easy">Easy (Knowledge)</option>
+<option value="Medium">Medium (Application)</option>
+<option value="Hard">Hard (Analytical)</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormMarks">Marks Allocation *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="qFormMarks" max="50" min="1" name="qFormMarks" type="number" value="1"/>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between mb-1">
+<label class="block text-xs font-semibold text-slate-700" for="qFormText">Question Statement / Stem *</label>
+<div class="flex gap-1 text-[11px] font-mono">
+<button class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border" onclick="AppQuestionBank.insertSymbol('√()')" type="button">√x</button>
+<button class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border" onclick="AppQuestionBank.insertSymbol('²')" type="button">x²</button>
+<button class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border" onclick="AppQuestionBank.insertSymbol('π')" type="button">π</button>
+<button class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border" onclick="AppQuestionBank.insertSymbol('Δ')" type="button">Δ</button>
+<button class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border" onclick="AppQuestionBank.insertSymbol('∫')" type="button">∫</button>
+<button class="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 rounded border" onclick="AppQuestionBank.insertSymbol('Ω')" type="button">Ω</button>
+</div>
+</div>
+<textarea class="w-full p-3 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="qFormText" name="qFormText" placeholder="Enter clear, unambiguous question text..." rows="3"></textarea>
+</div>
+<div class="p-3.5 bg-slate-50 rounded-lg border border-slate-200 space-y-3" id="qFormMCQOptionsBlock">
+<div class="text-xs font-bold text-slate-700 uppercase tracking-wider">MCQ Choices (A, B, C, D)</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-[11px] font-semibold text-slate-600 mb-1" for="qOptA">Option (A) *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" id="qOptA" placeholder="Choice A" type="text"/>
+</div>
+<div>
+<label class="block text-[11px] font-semibold text-slate-600 mb-1" for="qOptB">Option (B) *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" id="qOptB" placeholder="Choice B" type="text"/>
+</div>
+<div>
+<label class="block text-[11px] font-semibold text-slate-600 mb-1" for="qOptC">Option (C) *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" id="qOptC" placeholder="Choice C" type="text"/>
+</div>
+<div>
+<label class="block text-[11px] font-semibold text-slate-600 mb-1" for="qOptD">Option (D) *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white" id="qOptD" placeholder="Choice D" type="text"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormAnswer">Correct Answer Key / Marking Rubric *</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600" id="qFormAnswer" name="qFormAnswer" placeholder="Correct option or grading scheme" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="qFormImageInput">Attach Figure / Diagram (&lt;100KB Auto-Resize)</label>
+<input accept="image/jpeg,image/png,image/webp,image/gif" class="w-full text-xs text-slate-600 file:mr-2 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-blue-50 file:text-blue-700" id="qFormImageInput" onchange="AppImageProcessor.handleQuestionDiagramUpload(event)" type="file"/>
+<input id="qFormImageData" type="hidden" value=""/>
+<div class="text-[10px] text-slate-500 mt-1" id="qFormDiagramStatus">Optional figure for geometry/circuit questions.</div>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-200 flex items-center justify-end gap-2.5">
+<button class="touch-target px-4 py-2 rounded-lg border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100" onclick="AppQuestionBank.closeQuestionModal()" type="button">
                         Cancel
                     </button>
-                    <button type="submit" id="qFormSubmitBtn" class="touch-target btn-interactive px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow flex items-center gap-2">
-                        <i class="fa-solid fa-floppy-disk"></i> Save Question
+<button class="touch-target btn-interactive px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow flex items-center gap-2" id="qFormSubmitBtn" type="submit">
+<i class="fa-solid fa-floppy-disk"></i> Save Question
                     </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <div id="autoGenModal" class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4 overflow-y-auto no-print">
-        <div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-lg w-full overflow-hidden animate__animated animate__zoomIn animate__faster">
-            <div class="bg-emerald-900 text-white px-5 py-4 flex items-center justify-between">
-                <h3 class="font-bold text-sm sm:text-base flex items-center gap-2">
-                    <i class="fa-solid fa-wand-magic-sparkles text-emerald-300"></i> Smart Blueprint Paper Auto-Generator
+</div>
+</form>
+</div>
+</div>
+<div class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4 overflow-y-auto no-print" id="autoGenModal">
+<div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-lg w-full overflow-hidden animate__animated animate__zoomIn animate__faster">
+<div class="bg-emerald-900 text-white px-5 py-4 flex items-center justify-between">
+<h3 class="font-bold text-sm sm:text-base flex items-center gap-2">
+<i class="fa-solid fa-wand-magic-sparkles text-emerald-300"></i> Smart Blueprint Paper Auto-Generator
                 </h3>
-                <button type="button" onclick="AppBuilder.closeAutoGeneratorModal()" class="touch-target w-8 h-8 rounded-lg bg-emerald-800 hover:bg-emerald-700 text-emerald-100 flex items-center justify-center">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-
-            <form id="autoGenForm" class="p-5 space-y-4" novalidate>
-                <div>
-                    <label for="autoGenSubject" class="block text-xs font-semibold text-slate-700 mb-1">Target Subject</label>
-                    <select id="autoGenSubject" class="w-full touch-target">
-                        <option value="ALL">All Available Subjects (Comprehensive Test)</option>
-                        <option value="Physics">Physics</option>
-                        <option value="Computer Science">Computer Science</option>
-                        <option value="Chemistry">Chemistry</option>
-                        <option value="Mathematics">Mathematics</option>
-                    </select>
-                </div>
-
-                <div class="grid grid-cols-3 gap-3">
-                    <div>
-                        <label for="autoGenMCQCount" class="block text-xs font-semibold text-slate-700 mb-1">No. of MCQs</label>
-                        <input type="number" id="autoGenMCQCount" name="autoGenMCQCount" min="0" max="50" value="2" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                    </div>
-                    <div>
-                        <label for="autoGenShortCount" class="block text-xs font-semibold text-slate-700 mb-1">Short Qs</label>
-                        <input type="number" id="autoGenShortCount" name="autoGenShortCount" min="0" max="30" value="1" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                    </div>
-                    <div>
-                        <label for="autoGenLongCount" class="block text-xs font-semibold text-slate-700 mb-1">Long / Essay Qs</label>
-                        <input type="number" id="autoGenLongCount" name="autoGenLongCount" min="0" max="15" value="1" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                    </div>
-                </div>
-
-                <div>
-                    <label for="autoGenTitle" class="block text-xs font-semibold text-slate-700 mb-1">Generated Paper Title</label>
-                    <input type="text" id="autoGenTitle" name="autoGenTitle" value="Automated Assessment Examination 2026" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                </div>
-
-                <div class="pt-3 border-t border-slate-200 flex items-center justify-end gap-2">
-                    <button type="button" onclick="AppBuilder.closeAutoGeneratorModal()" class="touch-target px-4 py-2 rounded-lg border border-slate-300 text-slate-700 text-xs font-semibold">
+<button class="touch-target w-8 h-8 rounded-lg bg-emerald-800 hover:bg-emerald-700 text-emerald-100 flex items-center justify-center" onclick="AppBuilder.closeAutoGeneratorModal()" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<form class="p-5 space-y-4" id="autoGenForm" novalidate="">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="autoGenSubject">Target Subject</label>
+<select class="w-full touch-target" id="autoGenSubject">
+<option value="ALL">All Available Subjects (Comprehensive Test)</option>
+<option value="Physics">Physics</option>
+<option value="Computer Science">Computer Science</option>
+<option value="Chemistry">Chemistry</option>
+<option value="Mathematics">Mathematics</option>
+</select>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="autoGenMCQCount">No. of MCQs</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="autoGenMCQCount" max="50" min="0" name="autoGenMCQCount" type="number" value="2"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="autoGenShortCount">Short Qs</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="autoGenShortCount" max="30" min="0" name="autoGenShortCount" type="number" value="1"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="autoGenLongCount">Long / Essay Qs</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="autoGenLongCount" max="15" min="0" name="autoGenLongCount" type="number" value="1"/>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="autoGenTitle">Generated Paper Title</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="autoGenTitle" name="autoGenTitle" type="text" value="Automated Assessment Examination 2026"/>
+</div>
+<div class="pt-3 border-t border-slate-200 flex items-center justify-end gap-2">
+<button class="touch-target px-4 py-2 rounded-lg border border-slate-300 text-slate-700 text-xs font-semibold" onclick="AppBuilder.closeAutoGeneratorModal()" type="button">
                         Cancel
                     </button>
-                    <button type="submit" id="autoGenSubmitBtn" class="touch-target btn-interactive px-5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow flex items-center gap-2">
-                        <i class="fa-solid fa-bolt"></i> Compile & Open in Studio
+<button class="touch-target btn-interactive px-5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow flex items-center gap-2" id="autoGenSubmitBtn" type="submit">
+<i class="fa-solid fa-bolt"></i> Compile &amp; Open in Studio
                     </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <div id="passwordModal" class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-4 no-print">
-        <div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-md w-full overflow-hidden animate__animated animate__zoomIn animate__faster">
-            <div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
-                <h3 class="font-bold text-sm flex items-center gap-2">
-                    <i class="fa-solid fa-shield-keyhole text-blue-400"></i> Update Account Password
+</div>
+</form>
+</div>
+</div>
+<div class="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm hidden items-center justify-center p-4 no-print" id="passwordModal">
+<div class="bg-white border border-slate-300 rounded-xl shadow-2xl max-w-md w-full overflow-hidden animate__animated animate__zoomIn animate__faster">
+<div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
+<h3 class="font-bold text-sm flex items-center gap-2">
+<i class="fa-solid fa-shield-keyhole text-blue-400"></i> Update Account Password
                 </h3>
-                <button type="button" onclick="AppAuth.closePasswordModal()" class="touch-target w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <form id="changePasswordForm" class="p-5 space-y-4" novalidate>
-                <div>
-                    <label for="cpCurrentPass" class="block text-xs font-semibold text-slate-700 mb-1">Current Password</label>
-                    <input type="password" id="cpCurrentPass" name="cpCurrentPass" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                </div>
-                <div>
-                    <label for="cpNewPass" class="block text-xs font-semibold text-slate-700 mb-1">New Password (Min 8 chars + 1 special character)</label>
-                    <input type="password" id="cpNewPass" name="cpNewPass" class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg">
-                </div>
-                <div class="pt-2 flex justify-end gap-2">
-                    <button type="button" onclick="AppAuth.closePasswordModal()" class="touch-target px-4 py-2 rounded-lg border border-slate-300 text-xs font-semibold">Cancel</button>
-                    <button type="submit" class="touch-target btn-interactive px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold">Update Password</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <footer id="appGlobalFooter" class="theme-footer border-t border-slate-200 py-4 px-4 sm:px-6 mt-auto no-print">
-        <div class="max-w-[1920px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
-            <div class="flex items-center gap-2 font-medium">
-                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>EduForge Pro Academic Examination Paper System</span>
-            </div>
-            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 font-medium">
-                <span>Created by: <a href="https://www.linkedin.com/in/yasin-ullah-029229232/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-bold inline-flex items-center gap-1"><i class="fa-brands fa-linkedin"></i> Yasin Ullah</a></span>
-                <span class="hidden sm:inline text-slate-300">|</span>
-                <a href="https://www.linkedin.com/in/yasin-ullah-029229232/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 underline">https://www.linkedin.com/in/yasin-ullah-029229232/</a>
-                <span class="hidden sm:inline text-slate-300">|</span>
-                <span class="inline-flex items-center gap-1 font-semibold text-emerald-700"><i class="fa-brands fa-whatsapp"></i> WhatsApp: 03361593533</span>
-            </div>
-        </div>
-    </footer>
-
-    <script>
+<button class="touch-target w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center" onclick="AppAuth.closePasswordModal()" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<form class="p-5 space-y-4" id="changePasswordForm" novalidate="">
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="cpCurrentPass">Current Password</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="cpCurrentPass" name="cpCurrentPass" type="password"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-700 mb-1" for="cpNewPass">New Password (Min 8 chars + 1 special character)</label>
+<input class="w-full touch-target px-3 py-2 text-sm border border-slate-300 rounded-lg" id="cpNewPass" name="cpNewPass" type="password"/>
+</div>
+<div class="pt-2 flex justify-end gap-2">
+<button class="touch-target px-4 py-2 rounded-lg border border-slate-300 text-xs font-semibold" onclick="AppAuth.closePasswordModal()" type="button">Cancel</button>
+<button class="touch-target btn-interactive px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold" type="submit">Update Password</button>
+</div>
+</form>
+</div>
+</div>
+<footer class="theme-footer border-t border-slate-200 py-4 px-4 sm:px-6 mt-auto no-print" id="appGlobalFooter">
+<div class="max-w-[1920px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+<div class="flex items-center gap-2 font-medium">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span>EduForge Pro Academic Examination Paper System</span>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 font-medium">
+<span>Created by: <a class="text-blue-600 hover:underline font-bold inline-flex items-center gap-1" href="https://www.linkedin.com/in/yasin-ullah-029229232/" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-linkedin"></i> Yasin Ullah</a></span>
+<span class="hidden sm:inline text-slate-300">|</span>
+<a class="hover:text-blue-600 underline" href="https://www.linkedin.com/in/yasin-ullah-029229232/" rel="noopener noreferrer" target="_blank">https://www.linkedin.com/in/yasin-ullah-029229232/</a>
+<span class="hidden sm:inline text-slate-300">|</span>
+<span class="inline-flex items-center gap-1 font-semibold text-emerald-700"><i class="fa-brands fa-whatsapp"></i> WhatsApp: 03361593533</span>
+</div>
+</div>
+</footer>
+<script>
         const APP_CONFIG = {
             appName: "EduForge Pro | Academic Examination & Test Paper Creator System",
             baseUrl: "https://eduforge-pro-exam-system.app",
@@ -3521,5 +3441,5 @@
             AppRouter.navigate("/dashboard");
         });
     </script>
-</body>
+<script src="./pwa-register.js" type="module"></script></body>
 </html>

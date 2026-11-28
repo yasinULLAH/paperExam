@@ -1,31 +1,29 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+
+<html dir="ltr" lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exam Paper Maker & Management Software - ICMS Format</title>
-
-    <!-- Urdu & System Fonts -->
-    <link rel="stylesheet" href="libs/noto-nastaliq-urdu.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
-
-    <!-- Libraries for Standalone & Offline/Online Deployment -->
-    <script src="libs/html2canvas.min.js"></script>
-    <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exam Paper Maker &amp; Management Software - ICMS Format</title>
+<!-- Urdu & System Fonts -->
+<link href="libs/noto-nastaliq-urdu.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Libraries for Standalone & Offline/Online Deployment -->
+<script src="libs/html2canvas.min.js"></script>
+<script>
         if (typeof html2canvas === 'undefined') {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"><\/script>');
         }
     </script>
-    <script src="libs/jspdf.umd.min.js"></script>
-    <script>
+<script src="libs/jspdf.umd.min.js"></script>
+<script>
         if (!window.jspdf && typeof jsPDF === 'undefined') {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"><\/script>');
         }
     </script>
-
-    <style>
+<style>
         /* ===== BASE STYLES & RESET ===== */
         * {
             box-sizing: border-box;
@@ -635,373 +633,356 @@
             background-color: #0284c7;
         }
     </style>
-</head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
 <body>
-
-    <!-- Loading Overlay -->
-    <div class="loading" id="loading">
-        <div class="spinner"></div>
-    </div>
-
-    <!-- Notification Toast -->
-    <div class="notification" id="notification"></div>
-
-    <!-- Standalone Top App Header -->
-    <header class="app-top-header no-print">
-        <h1>
-            <span>📝 Exam Paper Maker & Management System</span>
-        </h1>
-        <div style="display: flex; align-items: center; gap: 10px;">
-            <span class="app-badge">ICMS A4 Format</span>
-        </div>
-    </header>
-
-    <main class="app-main-content">
-        <!-- Main Exam Paper Builder Container -->
-        <div class="exam-paper-builder-container" id="exam-paper">
-
-            <!-- Top Actions Bar -->
-            <div class="exam-paper-actions-bar no-print">
-                <button class="btn btn-info" id="btn-load-icms-sample" type="button" style="font-weight: 600;">
+<!-- Loading Overlay -->
+<div class="loading" id="loading">
+<div class="spinner"></div>
+</div>
+<!-- Notification Toast -->
+<div class="notification" id="notification"></div>
+<!-- Standalone Top App Header -->
+<header class="app-top-header no-print">
+<h1>
+<span>📝 Exam Paper Maker &amp; Management System</span>
+</h1>
+<div style="display: flex; align-items: center; gap: 10px;">
+<span class="app-badge">ICMS A4 Format</span>
+</div>
+</header>
+<main class="app-main-content">
+<!-- Main Exam Paper Builder Container -->
+<div class="exam-paper-builder-container" id="exam-paper">
+<!-- Top Actions Bar -->
+<div class="exam-paper-actions-bar no-print">
+<button class="btn btn-info" id="btn-load-icms-sample" style="font-weight: 600;" type="button">
                     ⚡ Load Sample Paper (ICMS English)
                 </button>
-                <button class="btn btn-primary" id="btn-toggle-preview-top" type="button" style="font-weight: 600;" onclick="toggleExamPaperPreview()">
+<button class="btn btn-primary" id="btn-toggle-preview-top" onclick="toggleExamPaperPreview()" style="font-weight: 600;" type="button">
                     🙈 Hide Preview
                 </button>
-                <button class="btn btn-success" id="btn-print-exam-paper" type="button" style="font-weight: 600;">
+<button class="btn btn-success" id="btn-print-exam-paper" style="font-weight: 600;" type="button">
                     🖨️ Print
                 </button>
-                <button class="btn btn-danger" id="btn-download-exam-pdf" type="button" style="font-weight: 600;">
+<button class="btn btn-danger" id="btn-download-exam-pdf" style="font-weight: 600;" type="button">
                     📥 Download PDF
                 </button>
-                <button class="btn btn-primary" id="btn-download-exam-png" type="button">
+<button class="btn btn-primary" id="btn-download-exam-png" type="button">
                     🖼️ Download PNG
                 </button>
-                <button class="btn btn-info" id="btn-save-paper-template" type="button">
+<button class="btn btn-info" id="btn-save-paper-template" type="button">
                     💾 Save Paper
                 </button>
-                <div style="display: flex; align-items: center; gap: 6px;">
-                    <select id="saved-papers-select" class="form-control" style="width: 200px; padding: 6px 10px; height: 35px;">
-                        <option value="">📂 Load Saved Paper...</option>
-                    </select>
-                    <button class="btn btn-primary btn-sm" id="btn-load-saved-paper" type="button" title="Load selected paper">Load</button>
-                    <button class="btn btn-danger btn-sm" id="btn-delete-saved-paper" type="button" title="Delete selected paper">✕</button>
-                </div>
-                <button class="btn btn-danger" id="btn-reset-exam-paper" type="button" style="margin-left: auto;">
+<div style="display: flex; align-items: center; gap: 6px;">
+<select class="form-control" id="saved-papers-select" style="width: 200px; padding: 6px 10px; height: 35px;">
+<option value="">📂 Load Saved Paper...</option>
+</select>
+<button class="btn btn-primary btn-sm" id="btn-load-saved-paper" title="Load selected paper" type="button">Load</button>
+<button class="btn btn-danger btn-sm" id="btn-delete-saved-paper" title="Delete selected paper" type="button">✕</button>
+</div>
+<button class="btn btn-danger" id="btn-reset-exam-paper" style="margin-left: auto;" type="button">
                     🔄 Reset / New Paper
                 </button>
-            </div>
-
-            <!-- Single column builder layout (Form on top, preview toggleable below) -->
-            <div class="exam-paper-grid">
-                <!-- Form & Builder Controls (Full width on top) -->
-                <div class="exam-paper-controls-col no-print">
-                    <!-- 1. Header Information -->
-                    <div class="exam-paper-card">
-                        <div class="exam-paper-card-title">
-                            <span>📝 Paper Details & Header</span>
-                            <small style="font-size: 12px; font-weight: normal; color: #64748b;">Live updates in preview</small>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group" style="flex: 2;">
-                                <label class="form-label">School / College Name</label>
-                                <input class="form-control" id="paper-school-name" type="text" placeholder="e.g. ICMS SCHOOL SYSTEM TOWNSHIP BANNU" value="ICMS SCHOOL SYSTEM TOWNSHIP BANNU">
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label class="form-label">Class</label>
-                                <input class="form-control" id="paper-class-name" list="paper-class-list" type="text" placeholder="e.g. English or 5th Grade" value="English">
-                                <datalist id="paper-class-list"></datalist>
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label">Paper / Subject</label>
-                                <input class="form-control" id="paper-subject-name" list="paper-subject-list" type="text" placeholder="e.g. English B or Mathematics" value="English B">
-                                <datalist id="paper-subject-list"></datalist>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label class="form-label">Examination Name</label>
-                                <input class="form-control" id="paper-exam-name" list="paper-exam-list" type="text" placeholder="e.g. Examination Dec-2025" value="Examination Dec-2025">
-                                <datalist id="paper-exam-list"></datalist>
-                            </div>
-                            <div class="form-group" style="max-width: 140px;">
-                                <label class="form-label">Time Allowed</label>
-                                <input class="form-control" id="paper-time-allowed" type="text" placeholder="e.g. 3:00 Hours" value="3:00 Hours">
-                            </div>
-                            <div class="form-group" style="max-width: 130px;">
-                                <label class="form-label">Total Marks</label>
-                                <input class="form-control" id="paper-total-marks" type="number" placeholder="100" value="100">
-                            </div>
-                        </div>
-                        <div class="form-row" style="align-items: center;">
-                            <div class="form-group" style="flex: 1;">
-                                <label class="form-label">School Logo (Optional)</label>
-                                <input class="form-control" id="paper-logo-input" type="file" accept="image/*" style="padding: 6px;">
-                                <small style="color: #64748b;">Upload a logo image to display on the top-right of the paper</small>
-                            </div>
-                            <div class="logo-preview-box" id="paper-logo-preview-wrapper" title="Logo Preview">
-                                <span id="logo-preview-placeholder" style="font-size: 11px; color: #94a3b8; text-align: center;">No Logo</span>
-                                <img id="paper-logo-preview" src="" alt="Logo" style="display: none;">
-                            </div>
-                            <button class="btn btn-danger btn-sm" id="btn-remove-logo" type="button" style="display: none;" title="Remove uploaded logo">Remove Logo</button>
-                        </div>
-                        <div style="background: #f1f5f9; padding: 10px 14px; border-radius: 6px; margin-top: 10px; display: flex; flex-wrap: wrap; gap: 20px;">
-                            <label style="display: flex; align-items: center; gap: 8px; font-size: 13.5px; cursor: pointer; font-weight: 600; color: #1e293b;">
-                                <input type="checkbox" id="paper-restart-numbering" checked style="width: 17px; height: 17px;">
-                                <span>Restart Question Numbering per Section (Qno1, Qno2... in each section)</span>
-                            </label>
-                            <label style="display: flex; align-items: center; gap: 8px; font-size: 13.5px; cursor: pointer; color: #475569;">
-                                <input type="checkbox" id="paper-show-marks" checked style="width: 16px; height: 16px;">
-                                <span>Show Marks in Question Header</span>
-                            </label>
-                        </div>
-
-                        <!-- A4 Paper Layout, Margins & Text Size Settings (لکھائی کا سائز اور مارجن) -->
-                        <div style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px; margin-top: 14px;">
-                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
-                                <div style="font-weight: 700; color: #0f172a; font-size: 14px; display: flex; align-items: center; gap: 6px;">
-                                    <span>📐 A4 Paper Text Size & Margins (لکھائی کا سائز، مارجن اور فاصلہ)</span>
-                                </div>
-                                <!-- Quick Fit Presets -->
-                                <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                                    <button type="button" class="btn btn-sm" onclick="applyPaperLayoutPreset('few_questions')" style="background: #e0e7ff; color: #3730a3; font-weight: 600; font-size: 12px; border: 1px solid #c7d2fe;" title="کم سوالات ہوں تو تحریر بڑی اور فاصلہ زیادہ رکھیں تاکہ پورا A4 پیج خوبصورت بھر جائے">
+</div>
+<!-- Single column builder layout (Form on top, preview toggleable below) -->
+<div class="exam-paper-grid">
+<!-- Form & Builder Controls (Full width on top) -->
+<div class="exam-paper-controls-col no-print">
+<!-- 1. Header Information -->
+<div class="exam-paper-card">
+<div class="exam-paper-card-title">
+<span>📝 Paper Details &amp; Header</span>
+<small style="font-size: 12px; font-weight: normal; color: #64748b;">Live updates in preview</small>
+</div>
+<div class="form-row">
+<div class="form-group" style="flex: 2;">
+<label class="form-label">School / College Name</label>
+<input class="form-control" id="paper-school-name" placeholder="e.g. ICMS SCHOOL SYSTEM TOWNSHIP BANNU" type="text" value="ICMS SCHOOL SYSTEM TOWNSHIP BANNU"/>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label class="form-label">Class</label>
+<input class="form-control" id="paper-class-name" list="paper-class-list" placeholder="e.g. English or 5th Grade" type="text" value="English"/>
+<datalist id="paper-class-list"></datalist>
+</div>
+<div class="form-group">
+<label class="form-label">Paper / Subject</label>
+<input class="form-control" id="paper-subject-name" list="paper-subject-list" placeholder="e.g. English B or Mathematics" type="text" value="English B"/>
+<datalist id="paper-subject-list"></datalist>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label class="form-label">Examination Name</label>
+<input class="form-control" id="paper-exam-name" list="paper-exam-list" placeholder="e.g. Examination Dec-2025" type="text" value="Examination Dec-2025"/>
+<datalist id="paper-exam-list"></datalist>
+</div>
+<div class="form-group" style="max-width: 140px;">
+<label class="form-label">Time Allowed</label>
+<input class="form-control" id="paper-time-allowed" placeholder="e.g. 3:00 Hours" type="text" value="3:00 Hours"/>
+</div>
+<div class="form-group" style="max-width: 130px;">
+<label class="form-label">Total Marks</label>
+<input class="form-control" id="paper-total-marks" placeholder="100" type="number" value="100"/>
+</div>
+</div>
+<div class="form-row" style="align-items: center;">
+<div class="form-group" style="flex: 1;">
+<label class="form-label">School Logo (Optional)</label>
+<input accept="image/*" class="form-control" id="paper-logo-input" style="padding: 6px;" type="file"/>
+<small style="color: #64748b;">Upload a logo image to display on the top-right of the paper</small>
+</div>
+<div class="logo-preview-box" id="paper-logo-preview-wrapper" title="Logo Preview">
+<span id="logo-preview-placeholder" style="font-size: 11px; color: #94a3b8; text-align: center;">No Logo</span>
+<img alt="Logo" id="paper-logo-preview" src="" style="display: none;"/>
+</div>
+<button class="btn btn-danger btn-sm" id="btn-remove-logo" style="display: none;" title="Remove uploaded logo" type="button">Remove Logo</button>
+</div>
+<div style="background: #f1f5f9; padding: 10px 14px; border-radius: 6px; margin-top: 10px; display: flex; flex-wrap: wrap; gap: 20px;">
+<label style="display: flex; align-items: center; gap: 8px; font-size: 13.5px; cursor: pointer; font-weight: 600; color: #1e293b;">
+<input checked="" id="paper-restart-numbering" style="width: 17px; height: 17px;" type="checkbox"/>
+<span>Restart Question Numbering per Section (Qno1, Qno2... in each section)</span>
+</label>
+<label style="display: flex; align-items: center; gap: 8px; font-size: 13.5px; cursor: pointer; color: #475569;">
+<input checked="" id="paper-show-marks" style="width: 16px; height: 16px;" type="checkbox"/>
+<span>Show Marks in Question Header</span>
+</label>
+</div>
+<!-- A4 Paper Layout, Margins & Text Size Settings (لکھائی کا سائز اور مارجن) -->
+<div style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px; margin-top: 14px;">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+<div style="font-weight: 700; color: #0f172a; font-size: 14px; display: flex; align-items: center; gap: 6px;">
+<span>📐 A4 Paper Text Size &amp; Margins (لکھائی کا سائز، مارجن اور فاصلہ)</span>
+</div>
+<!-- Quick Fit Presets -->
+<div style="display: flex; gap: 6px; flex-wrap: wrap;">
+<button class="btn btn-sm" onclick="applyPaperLayoutPreset('few_questions')" style="background: #e0e7ff; color: #3730a3; font-weight: 600; font-size: 12px; border: 1px solid #c7d2fe;" title="کم سوالات ہوں تو تحریر بڑی اور فاصلہ زیادہ رکھیں تاکہ پورا A4 پیج خوبصورت بھر جائے" type="button">
                                         ⚡ کم سوالات (Few Questions - Fill Page)
                                     </button>
-                                    <button type="button" class="btn btn-sm" onclick="applyPaperLayoutPreset('normal')" style="background: #ecfdf5; color: #065f46; font-weight: 600; font-size: 12px; border: 1px solid #a7f3d0;" title="معیاری سیٹنگ">
+<button class="btn btn-sm" onclick="applyPaperLayoutPreset('normal')" style="background: #ecfdf5; color: #065f46; font-weight: 600; font-size: 12px; border: 1px solid #a7f3d0;" title="معیاری سیٹنگ" type="button">
                                         ⚡ نارمل (Normal / Balanced)
                                     </button>
-                                    <button type="button" class="btn btn-sm" onclick="applyPaperLayoutPreset('many_questions')" style="background: #fef3c7; color: #92400e; font-weight: 600; font-size: 12px; border: 1px solid #fde68a;" title="زیادہ سوالات ہوں تو تحریر چھوٹی کریں تاکہ 1 پیج پر پورا آ جائے">
+<button class="btn btn-sm" onclick="applyPaperLayoutPreset('many_questions')" style="background: #fef3c7; color: #92400e; font-weight: 600; font-size: 12px; border: 1px solid #fde68a;" title="زیادہ سوالات ہوں تو تحریر چھوٹی کریں تاکہ 1 پیج پر پورا آ جائے" type="button">
                                         ⚡ زیادہ سوالات (Compact / Fit Page)
                                     </button>
-                                </div>
-                            </div>
-
-                            <div class="form-row" style="margin-bottom: 8px;">
-                                <!-- Font Size Control -->
-                                <div class="form-group" style="flex: 1; min-width: 220px;">
-                                    <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
-                                        <span>🔤 Font / Text Size (لکھائی کا سائز)</span>
-                                        <span id="paper-font-size-badge" style="background: #3b82f6; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">14px</span>
-                                    </label>
-                                    <div style="display: flex; gap: 6px; align-items: center;">
-                                        <button type="button" class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(-1)" title="Decrease text size" style="padding: 4px 10px; font-size: 14px; font-weight: bold; line-height: 1;">−</button>
-                                        <input type="range" id="paper-font-size-slider" min="11" max="22" step="1" value="14" style="flex: 1; cursor: pointer;" oninput="onPaperFontSizeChange(this.value)">
-                                        <button type="button" class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(1)" title="Increase text size" style="padding: 4px 10px; font-size: 14px; font-weight: bold; line-height: 1;">+</button>
-                                        <select class="form-control" id="paper-font-size-select" style="width: 110px; padding: 4px 8px; font-size: 12.5px;" onchange="onPaperFontSizeChange(this.value)">
-                                            <option value="11">11px (Tiny)</option>
-                                            <option value="12">12px (Small)</option>
-                                            <option value="13">13px (Compact)</option>
-                                            <option value="14" selected>14px (Normal)</option>
-                                            <option value="15">15px (Medium)</option>
-                                            <option value="16">16px (Large)</option>
-                                            <option value="17">17px (X-Large)</option>
-                                            <option value="18">18px (Huge)</option>
-                                            <option value="20">20px (Max)</option>
-                                            <option value="22">22px (Jumbo)</option>
-                                        </select>
-                                    </div>
-                                    <small style="color: #64748b; font-size: 11px;">سوالات کم ہوں تو سائز بڑا (16-18px)، زیادہ ہوں تو چھوٹا (12-13px) کریں</small>
-                                </div>
-
-                                <!-- Page Margins Control -->
-                                <div class="form-group" style="flex: 1; min-width: 220px;">
-                                    <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
-                                        <span>📐 Page Margins (حاشیہ / مارجن)</span>
-                                        <span id="paper-margin-badge" style="background: #0ea5e9; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">Normal (15mm)</span>
-                                    </label>
-                                    <div style="display: flex; gap: 6px; align-items: center;">
-                                        <select class="form-control" id="paper-margin-preset" style="flex: 1; padding: 5px 8px; font-size: 13px;" onchange="onPaperMarginPresetChange(this.value)">
-                                            <option value="narrow">Narrow / Tight (8mm) - زیادہ سوالات کے لیے</option>
-                                            <option value="normal" selected>Normal (15mm) - معیاری حاشیہ</option>
-                                            <option value="wide">Wide / Spacious (22mm) - کم سوالات کے لیے</option>
-                                            <option value="custom">Custom (کسٹم ملی میٹر)...</option>
-                                        </select>
-                                    </div>
-                                    <!-- Custom Margin Inputs -->
-                                    <div id="paper-custom-margins-row" style="display: none; margin-top: 6px; gap: 8px; align-items: center; background: #ffffff; padding: 6px 10px; border-radius: 4px; border: 1px solid #cbd5e1;">
-                                        <label style="font-size: 11px; font-weight: 600; margin: 0;">Top/Bot:</label>
-                                        <input type="number" id="paper-margin-tb" class="form-control" style="width: 58px; padding: 2px 6px; font-size: 12px;" min="4" max="40" value="15" onchange="onCustomMarginChange()">
-                                        <span style="font-size: 11px;">mm</span>
-                                        <label style="font-size: 11px; font-weight: 600; margin: 0; margin-left: 6px;">Left/Right:</label>
-                                        <input type="number" id="paper-margin-lr" class="form-control" style="width: 58px; padding: 2px 6px; font-size: 12px;" min="4" max="40" value="18" onchange="onCustomMarginChange()">
-                                        <span style="font-size: 11px;">mm</span>
-                                    </div>
-                                    <small style="color: #64748b; font-size: 11px;">A4 کاغذ کے چاروں طرف خالی حاشیہ کی پیمائش</small>
-                                </div>
-                            </div>
-
-                            <div class="form-row" style="margin-bottom: 0;">
-                                <!-- Question Spacing Control -->
-                                <div class="form-group" style="flex: 1; min-width: 180px;">
-                                    <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
-                                        <span>↔️ Question Spacing (سوالات کا فاصلہ)</span>
-                                        <span id="paper-qgap-badge" style="background: #8b5cf6; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">11px</span>
-                                    </label>
-                                    <div style="display: flex; gap: 6px; align-items: center;">
-                                        <input type="range" id="paper-qgap-slider" min="4" max="36" step="2" value="11" style="flex: 1; cursor: pointer;" oninput="onPaperQGapChange(this.value)">
-                                        <select class="form-control" id="paper-qgap-select" style="width: 120px; padding: 4px 8px; font-size: 12.5px;" onchange="onPaperQGapChange(this.value)">
-                                            <option value="6">Tight (6px)</option>
-                                            <option value="11" selected>Normal (11px)</option>
-                                            <option value="18">Relaxed (18px)</option>
-                                            <option value="26">Spacious (26px)</option>
-                                            <option value="34">Max Gap (34px)</option>
-                                        </select>
-                                    </div>
-                                    <small style="color: #64748b; font-size: 11px;">کم سوالات ہوں تو فاصلہ بڑھائیں تاکہ نیچے زیادہ خالی جگہ نہ بچے</small>
-                                </div>
-
-                                <!-- Line Height Control -->
-                                <div class="form-group" style="flex: 1; min-width: 180px;">
-                                    <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
-                                        <span>↕️ Line Height (سطروں کا درمیانی فاصلہ)</span>
-                                        <span id="paper-lineheight-badge" style="background: #10b981; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">1.4x</span>
-                                    </label>
-                                    <div style="display: flex; gap: 6px; align-items: center;">
-                                        <select class="form-control" id="paper-lineheight-select" style="flex: 1; padding: 5px 8px; font-size: 13px;" onchange="onPaperLineHeightChange(this.value)">
-                                            <option value="1.25">Tight / Compact (1.25x)</option>
-                                            <option value="1.4" selected>Standard (1.4x)</option>
-                                            <option value="1.6">Relaxed / 1.6x (کم سوالات کے لیے)</option>
-                                            <option value="1.85">Double / Spacious (1.85x)</option>
-                                        </select>
-                                    </div>
-                                    <small style="color: #64748b; font-size: 11px;">ہر سوال کے اندر لائنوں کے درمیان فاصلہ</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 2. Sections & Questions Builder -->
-                    <div class="exam-paper-card">
-                        <div class="exam-paper-card-title">
-                            <span>📚 Sections & Questions</span>
-                            <button class="btn btn-primary btn-sm" id="btn-add-section" type="button">
+</div>
+</div>
+<div class="form-row" style="margin-bottom: 8px;">
+<!-- Font Size Control -->
+<div class="form-group" style="flex: 1; min-width: 220px;">
+<label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
+<span>🔤 Font / Text Size (لکھائی کا سائز)</span>
+<span id="paper-font-size-badge" style="background: #3b82f6; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">14px</span>
+</label>
+<div style="display: flex; gap: 6px; align-items: center;">
+<button class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(-1)" style="padding: 4px 10px; font-size: 14px; font-weight: bold; line-height: 1;" title="Decrease text size" type="button">−</button>
+<input id="paper-font-size-slider" max="22" min="11" oninput="onPaperFontSizeChange(this.value)" step="1" style="flex: 1; cursor: pointer;" type="range" value="14"/>
+<button class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(1)" style="padding: 4px 10px; font-size: 14px; font-weight: bold; line-height: 1;" title="Increase text size" type="button">+</button>
+<select class="form-control" id="paper-font-size-select" onchange="onPaperFontSizeChange(this.value)" style="width: 110px; padding: 4px 8px; font-size: 12.5px;">
+<option value="11">11px (Tiny)</option>
+<option value="12">12px (Small)</option>
+<option value="13">13px (Compact)</option>
+<option selected="" value="14">14px (Normal)</option>
+<option value="15">15px (Medium)</option>
+<option value="16">16px (Large)</option>
+<option value="17">17px (X-Large)</option>
+<option value="18">18px (Huge)</option>
+<option value="20">20px (Max)</option>
+<option value="22">22px (Jumbo)</option>
+</select>
+</div>
+<small style="color: #64748b; font-size: 11px;">سوالات کم ہوں تو سائز بڑا (16-18px)، زیادہ ہوں تو چھوٹا (12-13px) کریں</small>
+</div>
+<!-- Page Margins Control -->
+<div class="form-group" style="flex: 1; min-width: 220px;">
+<label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
+<span>📐 Page Margins (حاشیہ / مارجن)</span>
+<span id="paper-margin-badge" style="background: #0ea5e9; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">Normal (15mm)</span>
+</label>
+<div style="display: flex; gap: 6px; align-items: center;">
+<select class="form-control" id="paper-margin-preset" onchange="onPaperMarginPresetChange(this.value)" style="flex: 1; padding: 5px 8px; font-size: 13px;">
+<option value="narrow">Narrow / Tight (8mm) - زیادہ سوالات کے لیے</option>
+<option selected="" value="normal">Normal (15mm) - معیاری حاشیہ</option>
+<option value="wide">Wide / Spacious (22mm) - کم سوالات کے لیے</option>
+<option value="custom">Custom (کسٹم ملی میٹر)...</option>
+</select>
+</div>
+<!-- Custom Margin Inputs -->
+<div id="paper-custom-margins-row" style="display: none; margin-top: 6px; gap: 8px; align-items: center; background: #ffffff; padding: 6px 10px; border-radius: 4px; border: 1px solid #cbd5e1;">
+<label style="font-size: 11px; font-weight: 600; margin: 0;">Top/Bot:</label>
+<input class="form-control" id="paper-margin-tb" max="40" min="4" onchange="onCustomMarginChange()" style="width: 58px; padding: 2px 6px; font-size: 12px;" type="number" value="15"/>
+<span style="font-size: 11px;">mm</span>
+<label style="font-size: 11px; font-weight: 600; margin: 0; margin-left: 6px;">Left/Right:</label>
+<input class="form-control" id="paper-margin-lr" max="40" min="4" onchange="onCustomMarginChange()" style="width: 58px; padding: 2px 6px; font-size: 12px;" type="number" value="18"/>
+<span style="font-size: 11px;">mm</span>
+</div>
+<small style="color: #64748b; font-size: 11px;">A4 کاغذ کے چاروں طرف خالی حاشیہ کی پیمائش</small>
+</div>
+</div>
+<div class="form-row" style="margin-bottom: 0;">
+<!-- Question Spacing Control -->
+<div class="form-group" style="flex: 1; min-width: 180px;">
+<label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
+<span>↔️ Question Spacing (سوالات کا فاصلہ)</span>
+<span id="paper-qgap-badge" style="background: #8b5cf6; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">11px</span>
+</label>
+<div style="display: flex; gap: 6px; align-items: center;">
+<input id="paper-qgap-slider" max="36" min="4" oninput="onPaperQGapChange(this.value)" step="2" style="flex: 1; cursor: pointer;" type="range" value="11"/>
+<select class="form-control" id="paper-qgap-select" onchange="onPaperQGapChange(this.value)" style="width: 120px; padding: 4px 8px; font-size: 12.5px;">
+<option value="6">Tight (6px)</option>
+<option selected="" value="11">Normal (11px)</option>
+<option value="18">Relaxed (18px)</option>
+<option value="26">Spacious (26px)</option>
+<option value="34">Max Gap (34px)</option>
+</select>
+</div>
+<small style="color: #64748b; font-size: 11px;">کم سوالات ہوں تو فاصلہ بڑھائیں تاکہ نیچے زیادہ خالی جگہ نہ بچے</small>
+</div>
+<!-- Line Height Control -->
+<div class="form-group" style="flex: 1; min-width: 180px;">
+<label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
+<span>↕️ Line Height (سطروں کا درمیانی فاصلہ)</span>
+<span id="paper-lineheight-badge" style="background: #10b981; color: white; border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: bold;">1.4x</span>
+</label>
+<div style="display: flex; gap: 6px; align-items: center;">
+<select class="form-control" id="paper-lineheight-select" onchange="onPaperLineHeightChange(this.value)" style="flex: 1; padding: 5px 8px; font-size: 13px;">
+<option value="1.25">Tight / Compact (1.25x)</option>
+<option selected="" value="1.4">Standard (1.4x)</option>
+<option value="1.6">Relaxed / 1.6x (کم سوالات کے لیے)</option>
+<option value="1.85">Double / Spacious (1.85x)</option>
+</select>
+</div>
+<small style="color: #64748b; font-size: 11px;">ہر سوال کے اندر لائنوں کے درمیان فاصلہ</small>
+</div>
+</div>
+</div>
+</div>
+<!-- 2. Sections & Questions Builder -->
+<div class="exam-paper-card">
+<div class="exam-paper-card-title">
+<span>📚 Sections &amp; Questions</span>
+<button class="btn btn-primary btn-sm" id="btn-add-section" type="button">
                                 + Add New Section
                             </button>
-                        </div>
-                        <div id="exam-sections-container">
-                            <!-- Dynamically populated sections -->
-                        </div>
-                        <div style="margin-top: 15px; text-align: center;">
-                            <button class="btn btn-primary" id="btn-add-section-bottom" type="button" style="padding: 8px 18px;">
+</div>
+<div id="exam-sections-container">
+<!-- Dynamically populated sections -->
+</div>
+<div style="margin-top: 15px; text-align: center;">
+<button class="btn btn-primary" id="btn-add-section-bottom" style="padding: 8px 18px;" type="button">
                                 + Add New Section (e.g. Section – B, Section – C)
                             </button>
-                        </div>
-                    </div>
-
-                    <!-- Bottom Dedicated Preview Button -->
-                    <div style="margin-top: 25px; padding: 22px; background: #f0fdf4; border: 2px dashed #86efac; border-radius: 8px; text-align: center;">
-                        <p style="margin: 0 0 12px 0; font-size: 15px; color: #166534; font-weight: 600;">
+</div>
+</div>
+<!-- Bottom Dedicated Preview Button -->
+<div style="margin-top: 25px; padding: 22px; background: #f0fdf4; border: 2px dashed #86efac; border-radius: 8px; text-align: center;">
+<p style="margin: 0 0 12px 0; font-size: 15px; color: #166534; font-weight: 600;">
                             ✨ تمام سوالات اور تفصیلات درج کرنے کے بعد پرچہ دیکھنے کے لیے نیچے کلک کریں:
                         </p>
-                        <button class="btn btn-success" id="btn-toggle-preview-bottom" type="button" onclick="toggleExamPaperPreview()" style="padding: 12px 30px; font-size: 16px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 12px rgba(34, 197, 94, 0.35);">
+<button class="btn btn-success" id="btn-toggle-preview-bottom" onclick="toggleExamPaperPreview()" style="padding: 12px 30px; font-size: 16px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 12px rgba(34, 197, 94, 0.35);" type="button">
                             🙈 Hide Paper Preview (پریویو چھپائیں)
                         </button>
-                    </div>
-                </div>
-
-                <!-- Paper Preview Section (Shows below form when user clicks View Paper Preview) -->
-                <div class="exam-paper-preview-col" id="exam-paper-preview-section" style="display: block;">
-                    <div class="icms-preview-panel">
-                        <div class="icms-preview-toolbar no-print" style="display: flex; flex-direction: column; gap: 8px;">
-                            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; width: 100%;">
-                                <div style="display: flex; align-items: center; gap: 8px;">
-                                    <h4 style="margin: 0; color: #1e293b; font-size: 16px; font-weight: bold;">📄 Exam Paper Preview (ICMS Format)</h4>
-                                    <span style="background: #22c55e; color: white; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;">A4 Format</span>
-                                </div>
-                                <div class="no-print" style="display: flex; gap: 8px; flex-wrap: wrap;">
-                                    <button class="btn btn-success btn-sm" onclick="printExamPaper()" type="button" title="Print paper">🖨️ Print</button>
-                                    <button class="btn btn-danger btn-sm" onclick="downloadExamPaperPDF()" type="button" title="Download PDF">📥 PDF</button>
-                                    <button class="btn btn-primary btn-sm" onclick="exportExamPaperPNG()" type="button" title="Download PNG">🖼️ PNG</button>
-                                    <button class="btn btn-danger btn-sm" onclick="toggleExamPaperPreview(false)" type="button" style="background-color: #64748b;" title="Hide preview">✕ Hide Preview</button>
-                                </div>
-                            </div>
-                            <!-- Live paper layout & size adjustment bar right above the paper -->
-                            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; background: #f8fafc; padding: 6px 12px; border-radius: 6px; border: 1px solid #e2e8f0; width: 100%; box-sizing: border-box;">
-                                <div style="display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: #334155;">
-                                    <span style="font-weight: 700; color: #0f172a;">⚡ Live A4 Fit:</span>
-                                    <button type="button" class="btn btn-sm" onclick="applyPaperLayoutPreset('few_questions')" style="background: #e0e7ff; color: #3730a3; padding: 2px 8px; font-size: 11px; font-weight: 600; border: 1px solid #c7d2fe;" title="کم سوالات ہوں تو سائز اور حاشیہ بڑا کریں">کم سوالات (Large)</button>
-                                    <button type="button" class="btn btn-sm" onclick="applyPaperLayoutPreset('normal')" style="background: #ecfdf5; color: #065f46; padding: 2px 8px; font-size: 11px; font-weight: 600; border: 1px solid #a7f3d0;" title="نارمل سائز">نارمل (Normal)</button>
-                                    <button type="button" class="btn btn-sm" onclick="applyPaperLayoutPreset('many_questions')" style="background: #fef3c7; color: #92400e; padding: 2px 8px; font-size: 11px; font-weight: 600; border: 1px solid #fde68a;" title="زیادہ سوالات کے لیے کمپیکٹ سائز">زیادہ سوالات (Compact)</button>
-                                </div>
-                                <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12.5px;">
-                                    <div style="display: flex; align-items: center; gap: 4px;">
-                                        <span style="font-weight: 600; color: #475569;">Text Size:</span>
-                                        <button type="button" class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(-1)" style="padding: 1px 8px; font-size: 12px; font-weight: bold;" title="Decrease text size">A−</button>
-                                        <span id="preview-font-size-indicator" style="font-weight: bold; min-width: 36px; text-align: center; color: #1e293b;">14px</span>
-                                        <button type="button" class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(1)" style="padding: 1px 8px; font-size: 12px; font-weight: bold;" title="Increase text size">A+</button>
-                                    </div>
-                                    <div style="display: flex; align-items: center; gap: 4px;">
-                                        <span style="font-weight: 600; color: #475569;">Margin:</span>
-                                        <button type="button" class="btn btn-secondary btn-sm" onclick="cyclePaperMargin()" id="preview-margin-btn" style="padding: 2px 8px; font-size: 11px;" title="Click to cycle: Narrow -> Normal -> Wide">📐 Normal (15mm)</button>
-                                    </div>
-                                    <div style="display: flex; align-items: center; gap: 4px;">
-                                        <span style="font-weight: 600; color: #475569;">Spacing:</span>
-                                        <button type="button" class="btn btn-secondary btn-sm" onclick="cyclePaperSpacing()" id="preview-spacing-btn" style="padding: 2px 8px; font-size: 11px;" title="Click to cycle: Tight -> Normal -> Wide">↔️ Normal</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="icms-paper-wrapper">
-                            <div id="exam-paper-print-area">
-                                <div class="icms-paper" id="icms-paper-document">
-                                    <!-- Header Section -->
-                                    <div class="icms-header-container" id="icms-header-container">
-                                        <img class="icms-header-logo" id="pv-logo-img" src="" alt="School Logo" style="display: none;">
-                                        <h1 class="icms-school-title" id="pv-school-title">ICMS SCHOOL SYSTEM TOWNSHIP BANNU</h1>
-                                        <table class="icms-meta-table">
-                                            <tbody>
-                                                <!-- Row 1: Class (left) and Time (right) -->
-                                                <tr>
-                                                    <td style="width: 33%; text-align: left; vertical-align: middle; white-space: nowrap;">
-                                                        <strong>Class:</strong> <span id="pv-class-text">English</span>
-                                                    </td>
-                                                    <td style="width: 34%; text-align: center; vertical-align: middle;"></td>
-                                                    <td class="icms-meta-right" style="width: 33%; text-align: right; vertical-align: middle; white-space: nowrap;">
-                                                        <strong>Time:</strong> <span id="pv-time-text">3:00 Hours</span>
-                                                    </td>
-                                                </tr>
-                                                <!-- Row 2: Paper (left), Examination (center), Total Marks (right) -->
-                                                <tr>
-                                                    <td style="width: 33%; text-align: left; vertical-align: middle; white-space: nowrap;">
-                                                        <strong>Paper:</strong> <span id="pv-paper-text">English B</span>
-                                                    </td>
-                                                    <td style="width: 34%; text-align: center; font-weight: bold; font-size: 14.5px; vertical-align: middle; white-space: nowrap;">
-                                                        <span id="pv-exam-text">Examination Dec-2025</span>
-                                                    </td>
-                                                    <td class="icms-meta-right" style="width: 33%; text-align: right; vertical-align: middle; white-space: nowrap;">
-                                                        <strong>Total Marks:</strong> <span id="pv-marks-text">100</span>
-                                                    </td>
-                                                </tr>
-                                            </tbody>
-                                        </table>
-                                        <div class="icms-header-divider"></div>
-                                    </div>
-                                    <!-- Dynamic Sections & Questions Content -->
-                                    <div id="pv-sections-content">
-                                        <!-- Rendered in real-time -->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Bottom Controls inside Preview -->
-                        <div class="no-print" style="margin-top: 15px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
-                            <button class="btn btn-success" onclick="printExamPaper()" type="button" style="padding: 8px 22px; font-weight: bold;">🖨️ Print Exam Paper</button>
-                            <button class="btn btn-danger" onclick="downloadExamPaperPDF()" type="button" style="padding: 8px 22px; font-weight: bold;">📥 Download PDF</button>
-                            <button class="btn btn-info" onclick="scrollToPaperForm()" type="button" style="padding: 8px 22px;">⬆️ Back to Form / Edit</button>
-                            <button class="btn btn-secondary" onclick="toggleExamPaperPreview(false)" type="button" style="padding: 8px 22px; background: #64748b; color: white;">🙈 Hide Preview</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <!-- ===== JAVASCRIPT APPLICATION LOGIC ===== -->
-    <script>
+</div>
+</div>
+<!-- Paper Preview Section (Shows below form when user clicks View Paper Preview) -->
+<div class="exam-paper-preview-col" id="exam-paper-preview-section" style="display: block;">
+<div class="icms-preview-panel">
+<div class="icms-preview-toolbar no-print" style="display: flex; flex-direction: column; gap: 8px;">
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; width: 100%;">
+<div style="display: flex; align-items: center; gap: 8px;">
+<h4 style="margin: 0; color: #1e293b; font-size: 16px; font-weight: bold;">📄 Exam Paper Preview (ICMS Format)</h4>
+<span style="background: #22c55e; color: white; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;">A4 Format</span>
+</div>
+<div class="no-print" style="display: flex; gap: 8px; flex-wrap: wrap;">
+<button class="btn btn-success btn-sm" onclick="printExamPaper()" title="Print paper" type="button">🖨️ Print</button>
+<button class="btn btn-danger btn-sm" onclick="downloadExamPaperPDF()" title="Download PDF" type="button">📥 PDF</button>
+<button class="btn btn-primary btn-sm" onclick="exportExamPaperPNG()" title="Download PNG" type="button">🖼️ PNG</button>
+<button class="btn btn-danger btn-sm" onclick="toggleExamPaperPreview(false)" style="background-color: #64748b;" title="Hide preview" type="button">✕ Hide Preview</button>
+</div>
+</div>
+<!-- Live paper layout & size adjustment bar right above the paper -->
+<div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; background: #f8fafc; padding: 6px 12px; border-radius: 6px; border: 1px solid #e2e8f0; width: 100%; box-sizing: border-box;">
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: #334155;">
+<span style="font-weight: 700; color: #0f172a;">⚡ Live A4 Fit:</span>
+<button class="btn btn-sm" onclick="applyPaperLayoutPreset('few_questions')" style="background: #e0e7ff; color: #3730a3; padding: 2px 8px; font-size: 11px; font-weight: 600; border: 1px solid #c7d2fe;" title="کم سوالات ہوں تو سائز اور حاشیہ بڑا کریں" type="button">کم سوالات (Large)</button>
+<button class="btn btn-sm" onclick="applyPaperLayoutPreset('normal')" style="background: #ecfdf5; color: #065f46; padding: 2px 8px; font-size: 11px; font-weight: 600; border: 1px solid #a7f3d0;" title="نارمل سائز" type="button">نارمل (Normal)</button>
+<button class="btn btn-sm" onclick="applyPaperLayoutPreset('many_questions')" style="background: #fef3c7; color: #92400e; padding: 2px 8px; font-size: 11px; font-weight: 600; border: 1px solid #fde68a;" title="زیادہ سوالات کے لیے کمپیکٹ سائز" type="button">زیادہ سوالات (Compact)</button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12.5px;">
+<div style="display: flex; align-items: center; gap: 4px;">
+<span style="font-weight: 600; color: #475569;">Text Size:</span>
+<button class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(-1)" style="padding: 1px 8px; font-size: 12px; font-weight: bold;" title="Decrease text size" type="button">A−</button>
+<span id="preview-font-size-indicator" style="font-weight: bold; min-width: 36px; text-align: center; color: #1e293b;">14px</span>
+<button class="btn btn-secondary btn-sm" onclick="adjustPaperFontSize(1)" style="padding: 1px 8px; font-size: 12px; font-weight: bold;" title="Increase text size" type="button">A+</button>
+</div>
+<div style="display: flex; align-items: center; gap: 4px;">
+<span style="font-weight: 600; color: #475569;">Margin:</span>
+<button class="btn btn-secondary btn-sm" id="preview-margin-btn" onclick="cyclePaperMargin()" style="padding: 2px 8px; font-size: 11px;" title="Click to cycle: Narrow -&gt; Normal -&gt; Wide" type="button">📐 Normal (15mm)</button>
+</div>
+<div style="display: flex; align-items: center; gap: 4px;">
+<span style="font-weight: 600; color: #475569;">Spacing:</span>
+<button class="btn btn-secondary btn-sm" id="preview-spacing-btn" onclick="cyclePaperSpacing()" style="padding: 2px 8px; font-size: 11px;" title="Click to cycle: Tight -&gt; Normal -&gt; Wide" type="button">↔️ Normal</button>
+</div>
+</div>
+</div>
+</div>
+<div class="icms-paper-wrapper">
+<div id="exam-paper-print-area">
+<div class="icms-paper" id="icms-paper-document">
+<!-- Header Section -->
+<div class="icms-header-container" id="icms-header-container">
+<img alt="School Logo" class="icms-header-logo" id="pv-logo-img" src="" style="display: none;"/>
+<h1 class="icms-school-title" id="pv-school-title">ICMS SCHOOL SYSTEM TOWNSHIP BANNU</h1>
+<table class="icms-meta-table">
+<tbody>
+<!-- Row 1: Class (left) and Time (right) -->
+<tr>
+<td style="width: 33%; text-align: left; vertical-align: middle; white-space: nowrap;">
+<strong>Class:</strong> <span id="pv-class-text">English</span>
+</td>
+<td style="width: 34%; text-align: center; vertical-align: middle;"></td>
+<td class="icms-meta-right" style="width: 33%; text-align: right; vertical-align: middle; white-space: nowrap;">
+<strong>Time:</strong> <span id="pv-time-text">3:00 Hours</span>
+</td>
+</tr>
+<!-- Row 2: Paper (left), Examination (center), Total Marks (right) -->
+<tr>
+<td style="width: 33%; text-align: left; vertical-align: middle; white-space: nowrap;">
+<strong>Paper:</strong> <span id="pv-paper-text">English B</span>
+</td>
+<td style="width: 34%; text-align: center; font-weight: bold; font-size: 14.5px; vertical-align: middle; white-space: nowrap;">
+<span id="pv-exam-text">Examination Dec-2025</span>
+</td>
+<td class="icms-meta-right" style="width: 33%; text-align: right; vertical-align: middle; white-space: nowrap;">
+<strong>Total Marks:</strong> <span id="pv-marks-text">100</span>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="icms-header-divider"></div>
+</div>
+<!-- Dynamic Sections & Questions Content -->
+<div id="pv-sections-content">
+<!-- Rendered in real-time -->
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Controls inside Preview -->
+<div class="no-print" style="margin-top: 15px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+<button class="btn btn-success" onclick="printExamPaper()" style="padding: 8px 22px; font-weight: bold;" type="button">🖨️ Print Exam Paper</button>
+<button class="btn btn-danger" onclick="downloadExamPaperPDF()" style="padding: 8px 22px; font-weight: bold;" type="button">📥 Download PDF</button>
+<button class="btn btn-info" onclick="scrollToPaperForm()" style="padding: 8px 22px;" type="button">⬆️ Back to Form / Edit</button>
+<button class="btn btn-secondary" onclick="toggleExamPaperPreview(false)" style="padding: 8px 22px; background: #64748b; color: white;" type="button">🙈 Hide Preview</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- ===== JAVASCRIPT APPLICATION LOGIC ===== -->
+<script>
         // Default Sample Paper matching ICMS.pdf specification
         const ICMS_SAMPLE_PAPER = {
             schoolName: "ICMS SCHOOL SYSTEM TOWNSHIP BANNU",
@@ -2473,5 +2454,5 @@
             initExamPaperMaker();
         });
     </script>
-</body>
+<script src="./pwa-register.js" type="module"></script></body>
 </html>
